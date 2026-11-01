@@ -11,7 +11,7 @@ text_version: "consolidado"
 last_amended: 2005-08-12
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775"
 original_pdf: "https://files.diariodarepublica.pt/1s/1976/04/08600/07380775.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Aprova a Constituição da República Portuguesa"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "decreto-aprovacao-constituicao-1976-dre-502635"
@@ -234,11 +234,11 @@ e) Regulamentar a procriação assistida, em termos que salvaguardem a dignidade
 
 f) Regular os impostos e os benefícios sociais, de harmonia com os encargos familiares;
 
-g) Definir, ouvidas as associações representativas das famílias, e executar uma política de família com carácter global e integrado.
+g) Definir, ouvidas as associações representativas das famílias, e executar uma política de família com carácter global e integrado;
 
 h) Promover, através da concertação das várias políticas sectoriais, a conciliação da actividade profissional com a vida familiar.
 
-- *Alterado pelo/a Artigo 11.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29*
+- *Alterado pelo/a Artigo 11.º do/a [Lei Constitucional n.º 1/2004 - Diário da República n.º 173/2004, Série I-A de 2004-07-24](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), em vigor a partir de 2004-07-29.*
 - *Alterado pelo/a Artigo 40.º do/a [Lei Constitucional n.º 1/97 - Diário da República n.º 218/1997, Série I-A de 1997-09-20](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562), em vigor a partir de 1997-10-05*
 - *Alterado pelo/a Artigo 56.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30*
 

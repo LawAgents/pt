@@ -9,10 +9,10 @@ date: 2024-12-05
 issuer: "Agricultura e Pescas"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-08-25
+last_amended: 2026-10-26
 source: "https://diariodarepublica.pt/dr/detalhe/portaria/2024-898989649"
 original_pdf: "https://files.diariodarepublica.pt/1s/2024/12/23600/0000900028.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Estabelece as regras nacionais complementares das intervenções «Reestruturação e conversão de vinhas (biológica)» e «Reestruturação e conversão de vinhas», do domínio «B.3 ― Programa nacional para apoio ao setor da vitivinicultura» do eixo «B ― Abordagem setorial integrada» do Plano Estratégico da Política Agrícola Comum, para Portugal (PEPAC Portugal)."
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-315-1-2024"
@@ -61,7 +61,7 @@ Para efeitos da aplicação da presente portaria, entende-se por:
 
 a) «Arranque», a eliminação completa das cepas que se encontram numa superfície plantada com vinha e retirada do material vegetativo e do sistema de suporte;
 
-b) «Área de vinha», a área do terreno ocupado com vinha, expressa em hectares, arredondada a quatro casas decimais, obtida por medição, em projeção horizontal, do contorno da parcela delimitada pelo perímetro exterior das videiras, ampliada com uma faixa tampão de largura igual a metade da distância entre as linhas, até ao limite do terreno, sendo que caso existam árvores em bordadura e sempre que as mesmas se situem na faixa tampão, não é descontada, à área da vinha, a área ocupada pelas árvores, sem prejuízo da aplicação, na Região Demarcada do Douro, das especificidades decorrentes da aplicação do conceito de parcela de vinha estabelecidas no estatuto das denominações de origem e indicações geográficas da Região Demarcada do Douro, aprovado pelo Decreto-Lei n.º 173/2009, de 3 de agosto, na sua redação em vigor, e, na Região Autónoma dos Açores, da aplicação das especificidades decorrentes das vinhas em «curraletas» ou «currais» em que a área de vinha é obtida pela delimitação efetuada pelo meio da largura do muro que circunscreve o conjunto de «curraletas» ou currais anexos;
+b) «Área de vinha», a área do terreno ocupado com vinha, expressa em hectares, arredondada a quatro casas decimais, obtida por medição, em projeção horizontal, do contorno da parcela delimitada pelo perímetro exterior das videiras, ampliada com uma faixa tampão de largura igual a metade da distância entre as linhas, até ao limite do terreno, sendo que caso existam árvores em bordadura e que se situem na faixa tampão, não é descontada, à área da vinha, a área ocupada pelas árvores, sem prejuízo da aplicação, na Região Demarcada do Douro, das especificidades decorrentes da aplicação do conceito de parcela de vinha estabelecidas no estatuto das denominações de origem e indicações geográficas da Região Demarcada do Douro, aprovado pelo Decreto-Lei n.º 106/2025, de 15 de setembro, e, na Região Autónoma dos Açores, da aplicação das especificidades decorrentes das vinhas em «curraletas» ou «currais» em que a área de vinha é obtida pela delimitação efetuada pelo meio da largura do muro que circunscreve o conjunto de «curraletas» ou currais anexos;
 
 c) «Autorização de replantação elegível», a autorização de replantação resultante do arranque de uma vinha em produção;
 
@@ -98,6 +98,8 @@ r) «Subparcela», a porção contínua de terreno homogéneo com a mesma ocupa�
 s) «Vinha estreme», a parcela de vinha com um número de árvores dispersas, no seu interior, inferior ou igual a 20 árvores por hectare;
 
 t) «Vinhas históricas», vinhas que não tenham chegado ao fim do seu ciclo de vida natural e cuja presença é reportada numa determinada área ou parcela antes da replantação aquando da filoxera, ou vinhas cujo cultivo visa suplantar constrangimentos ao ambiente físico e climático local com fortes ligações com os sistemas sociais e económicos regionais.
+
+- *Alterado pelo/a Artigo 2.º do/a [Portaria n.º 468/2026/1 - Diário da República n.º 207/2026, Série I de 2026-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/468-2026-1185031834), em vigor a partir de 2026-10-27, com efeitos a partir de 2026-09-10.*
 
 ### Artigo 4.º — Entidades competentes
 
@@ -421,7 +423,7 @@ c) Na impossibilidade de ser aplicado o referido na alínea anterior por facto n
 
 a) Encontrar-se integralmente executados até 30 de junho da campanha vitivinícola a que se refere e ser objeto dos correspondentes pedidos de pagamento da ajuda e da compensação financeira por perda de receita, sendo o caso, até àquela data;
 
-b) Ser objeto, após o início da execução do investimento, de um pedido de adiantamento da ajuda até 30 de junho da campanha vitivinícola a que se refere, de montante igual a 80 % do montante da ajuda aprovada, mediante a prestação de uma garantia a favor do IFAP, I. P., de igual montante, devendo os investimentos em causa encontrarem-se integralmente executados até 30 de junho da campanha vitivinícola seguinte e ser objeto, até essa data, de apresentação do pedido de pagamento final.
+b) Ser objeto de um pedido de adiantamento da ajuda até 30 de junho da campanha vitivinícola a que se refere, de montante igual a 80 % do montante da ajuda aprovada, mediante a prestação de uma garantia a favor do IFAP, I. P., de igual montante, devendo os investimentos em causa encontrar-se integralmente executados até 30 de junho da campanha vitivinícola seguinte e ser objeto, até essa data, de apresentação do pedido de pagamento final.
 
 2 - Os pedidos de pagamento só podem ser apresentados após a submissão das respetivas declarações de plantação no SIVV.
 
@@ -429,9 +431,11 @@ b) Ser objeto, após o início da execução do investimento, de um pedido de ad
 
 a) Depois de verificada a execução dos investimentos;
 
-b) Após o início da execução do investimento, mediante a prestação de uma garantia, nos termos da alínea b) do n.º 1, a qual é liberada no prazo máximo de 45 dias após o controlo no local, desde que se verifique que o investimento está totalmente executado.
+b) Mediante a prestação de uma garantia, nos termos da alínea b) do n.º 1, a qual é liberada no prazo máximo de 45 dias após o controlo no local, desde que se verifique que o investimento está totalmente executado.
 
 4 - Sempre que circunstâncias especiais o determinem, e sem prejuízo do disposto no número anterior, o prazo de apresentação dos pedidos de pagamento pode ser prorrogado pelo IFAP, I. P., após consulta ao IVV, I. P.
+
+- *Alterado pelo/a Artigo 2.º do/a [Portaria n.º 468/2026/1 - Diário da República n.º 207/2026, Série I de 2026-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/468-2026-1185031834), em vigor a partir de 2026-10-27, com efeitos a partir de 2026-09-10.*
 
 ### Artigo 19.º — Pagamentos
 

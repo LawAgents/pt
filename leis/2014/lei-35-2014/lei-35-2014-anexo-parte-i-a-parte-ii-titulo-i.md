@@ -12,7 +12,7 @@ text_version: "consolidado"
 last_amended: 2024-01-10
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-57466875"
 original_pdf: "https://files.diariodarepublica.pt/1s/2014/06/11700/0322003304.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Lei Geral do Trabalho em Funções Públicas"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "lei-35-2014"
@@ -331,13 +331,11 @@ b) Não sendo titular de um vínculo de emprego público, esteja inserida em amb
 
 - *Aditado pelo/a Artigo 3.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01*
 
-##### Artigo 16.º-C — Informação ao serviço de segurança e saúde no trabalh
-
-o
+##### Artigo 16.º-C — Informação ao serviço de segurança e saúde no trabalho
 
 O empregador público deve comunicar ao serviço de segurança e de saúde no trabalho e aos trabalhadores com funções específicas no domínio da segurança e da saúde no trabalho o início de exercício de funções de todos os trabalhadores com vínculo de emprego público, incluindo os trabalhadores em situação de mobilidade ou de cedência de interesse público, e das pessoas que não sejam titulares de uma relação jurídica de emprego público, nomeadamente estagiários, bolseiros e prestadores de serviços.
 
-- *Aditado pelo/a Artigo 3.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01*
+- *Aditado pelo/a Artigo 3.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830).*
 
 ##### Artigo 16.º-D — Serviços comuns
 

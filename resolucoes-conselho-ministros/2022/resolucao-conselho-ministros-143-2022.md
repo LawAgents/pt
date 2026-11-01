@@ -9,19 +9,15 @@ date: 2022-12-29
 issuer: "Presidência do Conselho de Ministros"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2024-03-01
+last_amended: 2026-10-30
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2022-854035377"
 original_pdf: "https://files.diariodarepublica.pt/1s/2022/12/25000/0000600007.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Autoriza a despesa relativa à expansão da Linha Vermelha do Metropolitano de Lisboa"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 ---
 
 # Resolução do Conselho de Ministros n.º 143/2022, de 29 de dezembro
-
-Resolução do Conselho de Ministros n.º 143/2022
-
-Sumário: Autoriza a despesa relativa à expansão da Linha Vermelha do Metropolitano de Lisboa.
 
 Em julho de 2021, o Conselho da União Europeia aprovou o Plano de Recuperação e Resiliência de Portugal (PRR), o qual prevê, no âmbito da componente C15 - Mobilidade Sustentável, o desenvolvimento de projetos para a melhoria dos sistemas de transporte coletivo, que promovam a utilização crescente do transporte público com a consequente redução da dependência do transporte individual rodoviário, contribuindo para a descarbonização do setor dos transportes e para a recuperação dos efeitos económicos e sociais resultantes da crise pandémica, em particular ao nível do emprego.
 
@@ -43,7 +39,7 @@ Assim:
 
 Nos termos da alínea c) do n.º 1 do artigo 5.º e do n.º 1 do artigo 6.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o Metropolitano de Lisboa, E. P. E., na qualidade de beneficiário direto, a realizar as despesas com os encargos relativos ao investimento do Plano de Recuperação e Resiliência (PRR), TC-C15-i01 - Expansão da Rede do Metro de Lisboa - Linha Vermelha até Alcântara, até ao montante global de (euro) 405 400 000,00, valor ao qual acresce o imposto sobre valor acrescentado (IVA) à taxa legal em vigor.
+1 - Autorizar o Metropolitano de Lisboa, E. P. E., a realizar despesa e a assumir os encargos plurianuais relativos ao investimento Expansão da Rede do Metro de Lisboa - Linha Vermelha até Alcântara, até ao montante global de 405 400 000,00 €, valor ao qual acresce o imposto sobre valor acrescentado (IVA) à taxa legal em vigor.
 
 2 - Estabelecer que os encargos orçamentais decorrentes da execução do plano de expansão referido no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
@@ -51,45 +47,67 @@ a) (Revogada.)
 
 b) (Revogada.)
 
-c) Até 2023: € 2 633 621,00;
+c) Em 2020: 887 112,00 €;
 
-d) Em 2024: € 70 000 000,00;
+d) Em 2021: 70 793,00 €;
 
-e) Em 2025: € 130 349 185,00;
+e) Em 2022: 1 192 909,00 €;
 
-f) Em 2026: € 190 417 194,00;
+f) Em 2023: 481 437,00 €;
 
-g) Em 2027: € 12 000 000,00.
+g) Em 2024: 16 599 084,00 €;
 
-3 - Determinar que o investimento é financiado pelo PRR e por verba inscrita ou a inscrever nos seguintes termos:
+h) Em 2025: 11 326 430,00 €;
 
-a) Verbas financiadas pelo PRR inscritas e a inscrever no orçamento de projetos do Metropolitano de Lisboa, E. P. E., no âmbito da componente C15 - Mobilidade Sustentável - Plano de Recuperação e Resiliência, Expansão da Rede do Metro de Lisboa - Linha Vermelha até Alcântara (TC-C15-i01), até ao montante global de € 357 509 619,00, sem prejuízo do disposto no artigo 16.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, repartidos da seguinte forma:
+i) Em 2026: 17 894 030,00 €;
+
+j) Em 2027: 48 910 954,00 €;
+
+k) Em 2028: 117 746 913,00 €;
+
+l) Em 2029: 112 331 113,00 €;
+
+m) Em 2030: 77 959 225,00 €.
+
+3 - Determinar que o investimento é financiado por verbas inscritas ou a inscrever no Orçamento do Metropolitano de Lisboa, E. P. E., e pelo Sustentável 2030 - Programa Temático para a Ação Climática e Sustentabilidade, nos seguintes termos:
+
+a) Verbas inscritas ou a inscrever no orçamento do Metropolitano de Lisboa, E. P. E., financiadas através de empréstimos a contrair junto do Banco Europeu de Investimento (BEI), até ao montante global de 305 400 000,00 €, repartidas da seguinte forma:
 
 i) (Revogada.)
 
 ii) (Revogada.)
 
-iii) Até 2023: € 2 633 621,00;
+iii) Em 2026: 24 225 898,00 €;
 
-iv) Em 2024: € 70 000 000,00;
+iv) Em 2027: 24 455 477,00 €;
 
-v) Em 2025: € 130 349 185,00;
+v) Em 2028: 66 428 287,00 €;
 
-vi) Em 2026: € 154 526 813,00;
+vi) Em 2029: 112 331 113,00 €;
 
-b) Verba inscrita ou a inscrever, até ao montante global de € 47 890 381, repartida da seguinte forma:
+vii) Em 2030: 77 959 225,00 €;
 
-i) Verba inscrita ou a inscrever, até ao montante global de € 35 890 381,00, no ano de 2026;
+b) Verbas financiadas pelo Sustentável 2030 - Programa Temático para a Ação Climática e Sustentabilidade, no montante de 100 000 000,00 €, e que pode ser reforçado em função das disponibilidades financeiras do Programa, o que determina a correspondente diminuição das contrapartidas no âmbito de outras fontes de financiamento, repartidas da seguinte forma:
 
-ii) Verba inscrita ou a inscrever, até ao montante global de € 12 000 000,00, no ano de 2027.
+i) Em 2026: 24 225 897,00 €;
 
-4 - Estabelecer que os montantes fixados para cada ano económico podem ser acrescidos do saldo apurado no ano que lhe antecede.
+ii) Em 2027: 24 455 477,00 €;
 
-5 - Estabelecer que caso seja obtido financiamento adicional ao presente investimento com origem no PRR, o valor estabelecido na alínea b) do n.º 3 é reduzido na respetiva proporção.
+iii) Em 2028: 51 318 626,00 €.
 
-6 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área do ambiente e da ação climática, a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
+4 - Estabelecer que os montantes fixados para cada ano económico podem ser acrescidos do saldo apurado no ano anterior.
 
-7 - Determinar que a presente resolução produz efeitos a 22 de junho de 2021.
+5 - Determinar que as verbas provenientes do Sustentável 2030 - Programa Temático para a Ação Climática e Sustentabilidade, previstas na alínea b) do n.º 3, não podem, a qualquer título, ser substituídas por receitas de impostos ou por quaisquer outras fontes de financiamento nacional, não constituindo a eventual perda, redução ou indisponibilidade daquele financiamento fundamento para a assunção dos respetivos encargos pelo Orçamento do Estado.
+
+6 - Determinar que os encargos financeiros previstos para o ano de 2026 a 2030 são integralmente suportados por verbas inscritas e a inscrever nas fontes de financiamento previstas no n.º 3 não havendo lugar, para este efeito, a qualquer reforço orçamental com recurso à dotação provisional ou outras dotações centralizadas do Ministério das Finanças, nem com recurso ao Capítulo 60 gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental.
+
+7 - Estabelecer que a assunção de encargos plurianuais decorrentes da presente resolução não pode, para os anos de 2027 e seguintes, fundamentar a atribuição do plafond adicional.
+
+8 - Delegar com a faculdade de subdelegação, no membro do Governo responsável pela área das infraestruturas e da habitação, a competência para a prática de todos os atos subsequentes a realizar no âmbito da presente resolução.
+
+9 - Mandatar o conselho de administração do Metropolitano de Lisboa, E. P. E., a procurar outras fontes de financiamento, nacionais ou comunitárias, enquadráveis neste projeto de investimento.
+
+10 - Determinar que a presente resolução produz efeitos a 22 de junho de 2021.
 
 ## Assinatura
 

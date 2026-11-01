@@ -12,7 +12,7 @@ text_version: "consolidado"
 last_amended: 2010-10-26
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-169471775"
 original_pdf: "https://files.diariodarepublica.pt/1s/2010/08/16700/0371103759.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Altera os Regulamentos de Aplicação das Medidas do PRODER"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-814-2010"
@@ -20,8 +20,6 @@ part: "Capítulo I a Capítulo XII"
 ---
 
 # Portaria n.º 814/2010, de 27 de agosto — Capítulo I a Capítulo XII
-
-Portaria n.º 814/2010
 
 de 27 de Agosto
 
@@ -769,7 +767,7 @@ Despesas elegíveis componente um - Produção
 
 ## Capítulo IV — Alteração ao Regulamento de Aplicação da Acção n.º 1.1.3, «Instalação de Jovens Agricultores», aprovado pela Portaria n.º 357-A/2008, de 9 de Maio
 
-### Artigo 6.º
+### Artigo 6.º — Alteração ao Regulamento aprovado pela Portaria n.º 357 -A/2008, de 9 de Maio
 
 Os artigos 6.º, 8.º, 10.º e 11.º do Regulamento de Aplicação da Acção n.º 1.1.3, «Instalação de Jovens Agricultores», aprovado pela Portaria n.º 357-A/2008, de 9 de Maio, passam a ter a seguinte redacção:
 
@@ -921,7 +919,7 @@ Análise dos pedidos de pagamento
 
 ## Capítulo VI — Alteração ao Regulamento de Aplicação da Acção n.º 4.2.1, «Formação Especializada», aprovado pela Portaria n.º 596-D/2008, de 8 de Julho
 
-### Artigo 8.º
+### Artigo 8.º — Alteração ao Regulamento aprovado pela Portaria n.º 596 -D/2008, de 8 de Julho
 
 Os artigos 8.º, 12.º, 13.º, 14.º, 17.º, 18.º e 20.º do Regulamento de Aplicação da Acção n.º 4.2.1, «Formação Especializada», aprovado pela Portaria n.º 596-D/2008, de 8 de Julho, passam a ter a seguinte redacção:
 

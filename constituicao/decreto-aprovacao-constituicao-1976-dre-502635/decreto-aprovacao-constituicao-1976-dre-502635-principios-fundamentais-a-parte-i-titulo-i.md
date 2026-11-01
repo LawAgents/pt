@@ -11,7 +11,7 @@ text_version: "consolidado"
 last_amended: 2005-08-12
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775"
 original_pdf: "https://files.diariodarepublica.pt/1s/1976/04/08600/07380775.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Aprova a Constituição da República Portuguesa"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "decreto-aprovacao-constituicao-1976-dre-502635"
@@ -67,9 +67,9 @@ São cidadãos portugueses todos aqueles que como tal sejam considerados pela le
 
 2. A lei define a extensão e o limite das águas territoriais, a zona económica exclusiva e os direitos de Portugal aos fundos marinhos contíguos.
 
-3. O Estado não aliena qualquer parte do território português ou dos direitos de soberania que sobre ele exerce, sem prejuízo de rectificação de fronteiras.
+3. O Estado não aliena qualquer parte do território português ou os direitos de soberania que sobre ele exerce, sem prejuízo de rectificação de fronteiras.
 
-- *Alterado pelo/a Artigo 4.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07*
+- *Alterado pelo/a Artigo 4.º do/a Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, 1º Suplemento, Série I de 1989-07-08, em vigor a partir de 1989-08-07.*
 - *Alterado pelo/a Artigo 4.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30*
 
 ### Artigo 6.º (Estado unitário)

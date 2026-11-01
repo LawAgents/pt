@@ -9,10 +9,10 @@ date: 2023-04-11
 issuer: "Economia e Mar"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-01-05
+last_amended: 2026-10-16
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-229976085"
 original_pdf: "https://files.diariodarepublica.pt/1s/2023/04/07100/0000200011.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Aprova o Regulamento Específico do Sistema de Incentivos Portugal Events"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 ---

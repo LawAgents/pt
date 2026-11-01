@@ -9,10 +9,10 @@ date: 2008-07-14
 issuer: "Ministério da Agricultura, do Desenvolvimento Rural e das Pescas"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2010-08-27
+last_amended: 2011-06-09
 source: "https://diariodarepublica.pt/dr/detalhe/portaria/2008-456533"
 original_pdf: "https://files.diariodarepublica.pt/1s/2008/07/13400/0442304430.pdf"
-retrieved: 2026-10-25
+retrieved: 2026-11-01
 summary: "Aprova o Regulamento de Aplicação da Subacção n.º 2.2.3.2, «Componente Animal», da Acção n.º 2.2.3, «Conservação e Melhoramento de Recursos Genéticos», da medida n.º 2.2, «Valorização de modos de produção», integrado no subprograma n.º 2, «Gestão sustentável do espaço rural», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PRODER"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-618-2008"
@@ -27,7 +27,9 @@ part: "Anexo — REGULAMENTO DE APLICAÇÃO DA SUBACÇÃO N.º 2.2.3.2, «COMPON
 
 #### Artigo 1.º — Objecto
 
-O presente Regulamento estabelece o regime de aplicação da subacção n.º 2.2.3.2, «Componente animal», da acção n.º 2.2.3, «Conservação e melhoramento de recursos genéticos», da medida n.º 2.2, «Valorização dos modos de produção integrada», do subprograma n.º 2, «Gestão sustentável do espaço rural», do Plano de Desenvolvimento Rural para o Continente, abreviadamente designado por PRODER.
+O presente Regulamento estabelece o regime de aplicação da subacção n.º 2.2.3.2, «Componente animal», da acção n.º 2.2.3, «Conservação e melhoramento de recursos genéticos», da medida n.º 2.2, «Valorização dos modos de produção integrada», do subprograma n.º 2, «Gestão sustentável do espaço rural», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PRODER.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 2.º — Objectivos
 
@@ -77,14 +79,17 @@ a) Disporem de um programa de conservação genética animal ou de um programa d
 
 b) Encontrarem-se legalmente constituídos;
 
-c) [Revogada];
+c) (Revogada.)
 
 d) Não estarem abrangidos por quaisquer disposições de exclusão resultante de incumprimento de obrigações decorrentes de quaisquer operações co-financiadas, realizadas desde 2000;
 
 e) No caso de entidades públicas em parceria, apresentar o contrato celebrado, com a identificação das obrigações das partes contratantes, no âmbito da operação e a respectiva participação financeira;
 
-f) Apresentarem uma declaração da DGV comprovativa da aprovação do Programa de Conservação Genética Animal ou do Programa de Melhoramento Genético Animal.
+f) Apresentarem uma declaração da DGV comprovativa da aprovação do Programa de Conservação Genética Animal ou do Programa de Melhoramento Genético Animal;
 
+g) Disporem de meios humanos e materiais de apoio necessários à realização das acções, directamente ou através de outras organizações de criadores, com vista ao cumprimento do Programa de Conservação Genética Animal ou do Programa de Melhoramento Genético Animal.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 - *Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 
 #### Artigo 7.º — Critérios de elegibilidade das operações
@@ -103,7 +108,9 @@ Podem beneficiar dos apoios previstos no presente Regulamento as acções decorr
 
 #### Artigo 9.º — Base de dados nacional
 
-É criada uma base de dados nacional, cujas especificações técnicas são definidas, pela DGV, seis meses após a publicação desta portaria, que é alimentada pela informação decorrente dos Programas de Conservação Genética Animal e de Melhoramento Genético Animal.
+Os beneficiários dos apoios decorrentes dos Programas de Conservação Genética Animal e dos Programas de Melhoramento Genético Animal são responsáveis pelo carregamento ou actualização da informação relativa a identificação dos animais constantes no respectivo livro genealógico ou registo zootécnico e das acções realizadas sobre estes, no âmbito do Sistema Nacional de Informação e Registo Animal (SNIRA), na medida em que estas funcionalidades sejam disponibilizadas.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 10.º — Obrigações dos beneficiários
 
@@ -113,7 +120,7 @@ a) Proceder à publicitação dos apoios que lhes forem atribuídos, nos termos 
 
 b) Cumprir as obrigações legais, designadamente as fiscais e para com a segurança social;
 
-c) Garantir que todos os pagamentos e recebimentos referentes à operação são efectuados através da conta bancária específica para o efeito;
+c) Garantir que todos os recebimentos referentes à operação são efectuados através de conta bancária específica para o efeito;
 
 d) Executar as acções previstas no Programa de Conservação Genética Animal ou no Programa de Melhoramento Genético Animal, conforme previsto na alínea a) do artigo 6.º;
 
@@ -121,7 +128,11 @@ e) Fornecer a informação relevante para a base de dados nacional, utilizando p
 
 f) Elaborar um relatório anual de execução do Programa de Conservação Genética Animal ou do Programa de Melhoramento Genético Animal, em conformidade com o artigo 15.º;
 
-g) Rever e adaptar o Programa de Conservação Genética Animal ou o Programa de Melhoramento Genético Animal.
+g) Rever e adaptar o Programa de Conservação Genética Animal ou o Programa de Melhoramento Genético Animal, até 28 de Fevereiro de cada ano, se ocorrerem alterações nas condições de elegibilidade, em função dos critérios constantes no anexo v;
+
+h) Terem um sistema de contabilidade organizada ou simplificada de acordo com o legalmente exigido.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 11.º — Forma e nível dos apoios
 
@@ -133,23 +144,44 @@ g) Rever e adaptar o Programa de Conservação Genética Animal ou o Programa de
 
 #### Artigo 12.º — Critérios de selecção dos pedidos de apoio
 
-Os pedidos de apoio que cumpram os critérios de elegibilidade que lhe são aplicáveis são avaliados e hierarquizados com os seguintes critérios de prioridade:
+1 - Os pedidos de apoio que cumpram os critérios de elegibilidade que lhe são aplicáveis são avaliados e hierarquizados com os seguintes critérios de prioridade:
 
 a) Raças autóctones, por ordem decrescente do risco de extinção, conforme definido no âmbito da acção n.º 2.2.2, «Protecção da biodiversidade doméstica», do PRODER e no anexo v;
 
 b) Raças exóticas e raça bovina Frísia.
 
+2 - A alteração dos critérios de selecção referidos no número anterior aprovada em conformidade com o procedimento legalmente previsto é divulgada no sítio do PRODER, em www.proder.pt.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
+
 ### Capítulo II — Procedimento
 
-#### Artigo 13 — Apresentação dos pedidos de apoio
+#### Artigo 13.º — Apresentação dos pedidos de apoio
 
-1 - Ao abrigo do disposto na alínea a) do n.º 2 do artigo 6.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, os pedidos de apoio são submetidos até 50 dias úteis após publicação da presente portaria.
+1 - Os pedidos de apoio são submetidos, ao abrigo do disposto no artigo 6.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, na modalidade de concurso, de período definido ou de período contínuo, consoante decisão do gestor, sendo os respectivos períodos de abertura divulgados pela autoridade de gestão com a antecedência de 10 dias seguidos, relativamente ao início do prazo de submissão.
 
-2 - Pode ser aberto novo período para submissão de pedidos de apoio, no ano de 2009, exclusivo para candidatos novos ou candidatos cujos pedidos não tenham sido aprovados no período anterior.
+2 - A apresentação dos pedidos de apoio efectua-se através do preenchimento e envio de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e está sujeita a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de apoio.
 
-3 - A apresentação dos pedidos de apoio efectua-se através de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e estão sujeitos a confirmação por via electrónica, no prazo máximo de três dias, considerando-se a data da confirmação como data de apresentação do pedido de apoio.
-
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 - *Alterado pelo/a Artigo do/a [Portaria n.º 1305/2008 - Diário da República n.º 219/2008, Série I de 2008-11-11](https://diariodarepublica.pt/dr/detalhe/portaria/1305-2008-439401), com efeitos a partir de 2008-07-15.*
+
+#### Artigo 13.º-A — Avisos de abertura e anúncios
+
+1 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são aprovados pelo gestor, após audição da comissão de gestão, e indicam, nomeadamente, o seguinte:
+
+a) O prazo para apresentação dos pedidos de apoio;
+
+b) O número máximo de pedidos de apoio admitidos por beneficiário;
+
+c) A dotação orçamental a atribuir;
+
+d) Os critérios de selecção e respectivos factores e fórmulas, em função dos objectivos e prioridade fixados.
+
+2 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são divulgados em www.proder.pt e publicitados em dois órgãos de comunicação social.
+
+3 - Dentro dos limites da elegibilidade temporal do programa, o aviso define o período de elegibilidade da realização das acções.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 14.º — Análise e decisão sobre os pedidos de apoio
 
@@ -157,7 +189,17 @@ b) Raças exóticas e raça bovina Frísia.
 
 2 - O parecer referido no número anterior é emitido num prazo máximo de 30 dias úteis a contar do termo de apresentação dos pedidos de apoio.
 
-3 - Os pedidos de apoio são objecto de decisão pelo gestor, após audição da autoridade de gestão, sendo a mesma comunicada aos candidatos pela DRAP no prazo máximo de 10 dias úteis a contar da data de emissão do parecer.
+3 - São solicitados aos candidatos, pelas DRAP, quando se justifique, os documentos exigidos ou elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta fundamento para a não aprovação do pedido.
+
+4 - Os pedidos de apoio são objecto de decisão pelo gestor, após audição da comissão de gestão, sendo a mesma comunicada aos candidatos, pelas DRAP, no prazo máximo de 15 dias úteis a contar da data de recepção do parecer previsto no n.º 2.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
+
+#### Artigo 14.º-A — Readmissão de pedidos de apoio
+
+Os pedidos de apoio que tenham sido objecto de parecer favorável e que não tenham sido aprovados por insuficiência orçamental podem, mediante decisão do gestor, ser aprovados em caso de disponibilidade orçamental, de acordo com a hierarquização obtida no respectivo concurso ou período.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 15.º — Execução e avaliação dos Programas
 
@@ -173,15 +215,19 @@ b) Raças exóticas e raça bovina Frísia.
 
 #### Artigo 17.º — Apresentação dos pedidos de pagamento
 
-1 - A apresentação dos pedidos de pagamento efectua-se através de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e estão sujeitos a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de pagamento.
+1 - A apresentação dos pedidos de pagamento efectua-se através de formulário electrónico disponível no sítio da Internet do IFAP, I. P., em www.ifap.pt, e está sujeita a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de pagamento.
 
 2 - As entidades beneficiárias podem apresentar quatro pedidos de pagamento anuais, até 31 de Março, 30 de Junho, 30 de Setembro e 31 de Dezembro, reportando-se às acções efectivamente realizadas, de acordo com o programa previamente aprovado.
 
-#### Artigo 18.º — Análise dos pedidos de pagamento e autorização de despesa
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
+
+#### Artigo 18.º — Análise dos pedidos de pagamento
 
 1 - As DRAP analisam os pedidos de pagamento no prazo máximo de 20 dias úteis a contar da data de apresentação dos pedidos, após validação das acções efectuada pela DGV.
 
-2 - Para efeitos de pagamento ao beneficiário, o gestor emite as autorizações de despesa validada e envia-as ao IFAP, I. P.
+2 - Para efeitos de pagamento ao beneficiário, as DRAP comunicam a validação da realização das acções ao IFAP, I. P.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 #### Artigo 19.º — Pagamentos
 
@@ -193,9 +239,11 @@ Os Programas de Conservação Genética Animal ou de Melhoramento Genético Anim
 
 #### Artigo 21.º — Reduções e exclusões
 
-1 - Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis aos beneficiários as reduções e as exclusões previstas no Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
+1 - Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis às entidades promotoras as reduções e as exclusões previstas no Regulamento (UE) n.º 65/2011, da Comissão, de 27 de Janeiro.
 
 2 - Caso não se verifique a obtenção dos resultados previstos nos relatórios de execução anual, e se tal não se dever a causas devidamente justificadas, o gestor, mediante parecer da DGV, pode decidir a exclusão, total ou parcial, da entidade beneficiária do apoio.
+
+- *Alterado pelo/a Artigo 6.º do/a [Portaria n.º 228/2011 - Diário da República n.º 112/2011, Série I de 2011-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/228-2011-670056), em vigor a partir de 2011-06-10.*
 
 #### Artigo 22.º — Disposições transitórias
 
@@ -323,9 +371,9 @@ Estrutura geral de um programa de conservação genética animal in situ, elabor
 
 4.3.3 - Medição:
 
-4.3.3.1 - Mensurável nos candidatos à selecção? Parentes?
+4.3.3.1 - Mensurável nos candidatos à selecção; parentes;
 
-4.3.3.2 - Facilidade? Custo? Idade, registos repetidos, etc.
+4.3.3.2 - Facilidade; custo; idade; registos repetidos.
 
 5 - Avaliação de esquemas alternativos:
 
@@ -396,6 +444,8 @@ Estrutura geral de um programa de conservação genética animal in situ, elabor
 8.4 - Programação dos acasalamentos;
 
 8.5 - Utilização de marcadores genéticos.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1049/2010 - Diário da República n.º 197/2010, Série I de 2010-10-11](https://diariodarepublica.pt/dr/detalhe/portaria/1049-2010-342802), em vigor a partir de 2010-10-12.*
 
 ### Anexo V — Raças autóctones abrangidas
 

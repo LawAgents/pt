@@ -9,10 +9,10 @@ date: 2008-05-09
 issuer: "Ministério da Agricultura, do Desenvolvimento Rural e das Pescas"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2009-06-18
+last_amended: 2011-05-05
 source: "https://diariodarepublica.pt/dr/detalhe/portaria/2008-618169"
 original_pdf: "https://files.diariodarepublica.pt/1s/2008/05/09001/0000200006.pdf"
-retrieved: 2026-10-25
+retrieved: 2026-11-01
 summary: "Aprova o Regulamento de Aplicação da Acção n.º 1.1.3, «Instalação de Jovens Agricultores», da medida n.º 1.1, «Inovação e desenvolvimento empresarial», integrada no subprograma n.º 1, «Promoção da competitividade», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PRODER"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-357-a-2008"
@@ -27,17 +27,27 @@ part: "Anexo — REGULAMENTO DE APLICAÇÃO DA ACÇÃO N.º 1.1.3, «INSTALAÇÃ
 
 #### Artigo 1.º — Objecto
 
-O presente Regulamento estabelece o regime de aplicação da acção n.º 1.1.3, «Instalação de jovens agricultores», da medida n.º 1.1, «Inovação e desenvolvimento empresarial», integrada no subprograma n.º 1, «Promoção da competitividade», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PRODER.
+1 - O presente Regulamento estabelece o regime de aplicação da acção n.º 1.1.3, «Instalação de jovens agricultores», da medida n.º 1.1, «Inovação e desenvolvimento empresarial», integrada no subprograma n.º 1, «Promoção da competitividade», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PRODER.
+
+2 - O apoio a conceder no âmbito do presente Regulamento reveste as seguintes tipologias:
+
+a) Prémio à instalação;
+
+b) Apoio aos investimentos realizados na exploração, incluindo pequenos investimentos de transformação e comercialização de produtos agrícolas provenientes da própria exploração.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 
 #### Artigo 2.º — Objectivos
 
-O apoio previsto no presente Regulamento, designado «prémio à primeira instalação», prossegue os seguintes objectivos:
+O apoio previsto no presente Regulamento prossegue os seguintes objectivos:
 
 a) Fomentar a renovação e o rejuvenescimento das empresas agrícolas;
 
-b) Promover o processo de instalação de jovens agricultores;
+b) Promover o processo de instalação de jovens agricultores e o desenvolvimento e adaptação das suas explorações agrícolas;
 
 c) Contribuir para uma adequada formação e qualificação profissional dos jovens agricultores.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 
 #### Artigo 3.º — Definições
 
@@ -47,19 +57,33 @@ b) «Exploração agrícola», o conjunto de unidades de produção submetidas a
 
 c) «Jovem agricultor», o agricultor que, à data da apresentação do pedido, tem mais de 18 e menos de 40 anos de idade.
 
-d) «Primeira instalação», a situação em que o jovem agricultor assume pela primeira vez a titularidade de uma exploração agrícola.
+d) «Primeira instalação», a situação em que o jovem agricultor assume formalmente a gestão e titularidade da exploração agrícola, considerando-se como tal a data de apresentação do pedido de apoio a esta acção, nos casos em que este pedido venha a ser aprovado.
 
-e) «Titular de uma exploração agrícola», o gestor do aparelho produtivo e detentor, a qualquer título legítimo, do património fundiário necessário à produção de um ou vários produtos agrícolas.
+e) «Titular de uma exploração agrícola», o gestor do aparelho produtivo e detentor, a qualquer título, do património fundiário necessário à produção de um ou vários produtos agrícolas.
 
 f) «Unidade de produção», o conjunto de parcelas agrícolas, agro-florestais ou florestais, contínuas ou não, que constituem uma unidade técnico-económica, caracterizada pela utilização em comum da mão-de-obra e dos meios de produção, submetida a uma gestão única, independentemente do título de posse, do regime jurídico e da área ou localização.
 
+g) «Produtos agrícolas», os produtos abrangidos pelo anexo i do Tratado de Amesterdão, com excepção dos produtos da pesca e da aquicultura abrangidos pelo Regulamento (CE) n.º 104/2000, do Conselho, de 17 de Dezembro de 1999.
+
+h) «Termo da operação», o ano de conclusão da operação, determinado no contrato de financiamento.
+
+i) «Valor do investimento do plano empresarial (VIPE)», o valor considerado para efeito do cálculo do prémio à instalação.
+
+j) «Valor do investimento elegível», o valor considerado para efeito do cálculo do apoio ao investimento.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1162/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2009-491192), em vigor a partir de 2009-10-03, com efeitos a partir de 2008-05-10.*
+
 #### Artigo 4.º — Beneficiários
 
-Podem beneficiar do prémio à primeira instalação previsto no presente Regulamento:
+Podem beneficiar do apoio previsto no presente Regulamento:
 
-a) Os jovens agricultores que se instalem, pela primeira vez, numa exploração agrícola nos seis meses anteriores à data de apresentação do pedido de apoio;
+a) Os jovens agricultores que se instalem pela primeira vez numa exploração agrícola;
 
 b) As pessoas colectivas que revistam a forma de sociedade por quotas com a actividade agrícola como objecto social, desde que os sócios gerentes que sejam detentores da maioria do capital social tenham mais de 18 e menos de 40 anos à data de apresentação do pedido, e se instalem pela primeira vez como tal.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1162/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2009-491192), em vigor a partir de 2009-10-03, com efeitos a partir de 2008-05-10.*
 
 #### Artigo 5.º — Critérios de elegibilidade dos beneficiários
 
@@ -67,17 +91,23 @@ b) As pessoas colectivas que revistam a forma de sociedade por quotas com a acti
 
 a) Possuírem o 9.º ano de escolaridade;
 
-b) Possuírem a aptidão e competência profissional adequada de acordo com os requisitos mínimos definidos no anexo i, sem prejuízo do disposto na alínea e) do n.º 1 do artigo 6.º;
+b) Possuírem a aptidão e competência profissional adequada de acordo com os requisitos mínimos definidos no anexo i, sem prejuízo do disposto na alínea m) do n.º 1 do artigo 7.º;
 
-c) Deterem a titularidade da exploração agrícola objecto da primeira instalação;
+c) Encontrarem-se legalmente constituídos, quando se tratem de pessoas colectivas;
 
-d) Deterem um sistema de contabilidade organizada, ou um sistema de contabilidade simplificada, aplicado nos termos das normas RICA, ou outros equiparados e reconhecidos para o efeito.
+d) (Revogada.)
 
-2 - Os candidatos devem apresentar um plano empresarial relativo a um período de cinco anos, com coerência técnica, económica e financeira para uma exploração que apresente viabilidade económica de acordo com os critérios constantes do anexo ii, do qual conste, nomeadamente, o seguinte:
+e) Cumprirem as condições legais necessárias ao exercício da respectiva actividade, nomeadamente terem a situação regularizada em matéria de licenciamentos;
+
+f) Não terem obtido aprovação de quaisquer ajudas ao investimento antes da data de apresentação do pedido de apoio;
+
+g) Não terem recebido quaisquer ajudas à produção ou à actividade agrícola, excepto nos dois anos anteriores ao ano de apresentação do pedido de apoio.
+
+2 - Os candidatos devem apresentar um plano empresarial de desenvolvimento da exploração agrícola do qual conste, nomeadamente, o seguinte:
 
 a) Situação inicial da exploração;
 
-b) Etapas e metas específicas, físicas e financeiras, para o desenvolvimento das actividades da exploração com o respectivo cronograma;
+b) Etapas e metas específicas para o desenvolvimento das actividades da exploração;
 
 c) Descrição de acções ou serviços necessários ao desenvolvimento da actividade agrícola;
 
@@ -85,128 +115,228 @@ d) Descrição detalhada dos investimentos, designadamente os necessários para 
 
 3 - Os candidatos devem ainda apresentar um plano de formação, com a identificação da formação necessária para adquirir a aptidão e competência profissional adequada quando, à data da apresentação do pedido de apoio, não a possuírem, bem como da formação complementar de interesse relevante para o exercício das actividades da exploração agrícola.
 
-#### Artigo 6.º — Obrigações dos beneficiários
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 
-1 - Para além das obrigações enunciadas no Decreto-Lei n.º 37-A/2008, de 5 de Março, os beneficiários do prémio à primeira instalação devem:
+#### Artigo 6.º — Critérios de elegibilidade das operações
 
-a) Cumprir o plano empresarial;
+1 - Podem beneficiar do apoio previsto no presente Regulamento as operações que reúnam as seguintes condições:
 
-b) Manter a actividade e as condições legais necessárias ao exercício da mesma durante o período de cinco anos a contar da data de celebração do contrato de financiamento;
+a) Cujo valor elegível do investimento, apurado na análise da respectiva candidatura, seja igual ou superior a (euro) 5000;
 
-c) Manter um sistema de contabilidade nos termos previstos na alínea d) do n.º 1 do artigo 5.º;
+b) Não conflituem com outras medidas que se enquadrem no âmbito de regimes de apoio ao abrigo da Organização Comum dos Mercados Agrícolas ('OCM única') e respeitem quaisquer restrições à produção ou outras condicionantes do apoio a título da mesma;
 
-d) Cumprir as obrigações legais, designadamente as fiscais e para com a segurança social;
+c) Cujo investimento não seja incompatível com compromissos ou obrigações a que as parcelas, objecto do investimento, estejam sujeitas;
 
-e) Se aplicável, adquirir, no prazo máximo de 36 meses a contar da data de celebração do contrato de financiamento, a aptidão e competência profissional adequada, bem como a formação complementar de interesse relevante para o exercício das actividades da exploração agrícola.
+d) Apresentem viabilidade económica, medida através do valor actualizado líquido, tendo a actualização como referência a taxa de refinanciamento (REFI) do Banco Central Europeu em vigor à data da abertura do concurso, à data de início do período ou à data de apresentação do pedido de apoio, consoante a modalidade de submissão;
 
-2 - Os beneficiários do prémio à primeira instalação devem ainda possuir o registo da exploração no Sistema de Identificação Parcelar (SIP).
+e) Apresentem coerência técnica, económica e financeira;
 
-#### Artigo 7.º — Forma e valor do apoio
+f) Cumpram as disposições legais aplicáveis aos investimentos propostos, designadamente em matéria de licenciamento.
 
-Os apoios são concedidos sob a forma de subsídio não reembolsável, no valor de (euro) 40 000 por beneficiário.
+2 - São elegíveis as despesas de investimento realizadas após a apresentação do pedido de apoio, excepto as despesas referidas nos n.os 7 e 10 do anexo ii, desde que realizadas até três meses antes da apresentação do pedido de apoio.
 
-#### Artigo 8.º — Critérios de selecção dos pedidos de apoio
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 6.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 
-1 - Os pedidos de prémio à primeira instalação são avaliados de acordo com a aplicação dos seguintes factores:
+#### Artigo 7.º — Obrigações dos beneficiários
 
-a) A valia do plano empresarial (VPE), que valoriza a capacidade intrínseca da exploração agrícola de gerar riqueza;
+1 - Os beneficiários do apoio previsto no presente Regulamento devem cumprir, além das obrigações enunciadas no Decreto-Lei n.º 37-A/2008, de 5 de Março, as seguintes obrigações:
 
-b) A valia do plano de formação (VPF), que valoriza a aptidão e competência profissional adequada, necessária ao jovem agricultor para gerir e desenvolver as actividades da exploração agrícola, bem como a iniciativa individual de se actualizar nos vários domínios de interesse relevante ao exercício da actividade.
+a) Executar a operação nos termos e prazos fixados no contrato de financiamento e cumprir o plano empresarial;
 
-2 - Os pedidos são pontuados em função do resultado do cálculo da respectiva valia dos jovens agricultores (VJA), efectuado de acordo com a fórmula constante do anexo iii.
+b) Proceder à publicitação dos apoios que lhes forem atribuídos, nos termos da legislação comunitária aplicável e das orientações técnicas do PRODER;
+
+c) Cumprir as obrigações legais, designadamente as fiscais e para com a segurança social;
+
+d) Cumprir as normas legais aplicáveis em matéria de segurança e higiene no trabalho;
+
+e) Ter um sistema de contabilidade organizada ou simplificada de acordo com o legalmente exigido;
+
+f) Manter a actividade e as condições legais necessárias ao exercício da mesma durante o período de cinco anos a contar da data de celebração do contrato, ou até ao termo da operação, se tal termo ultrapassar os cinco anos;
+
+g) Não locar, alienar ou por qualquer forma onerar os equipamentos, as plantações e as instalações co-financiadas, durante o período de cinco anos a contar da data de celebração do contrato ou até ao termo da operação, sem prévia autorização da autoridade de gestão;
+
+h) Assegurar o autofinanciamento necessário à execução da operação;
+
+i) Garantir que todos os pagamentos e recebimentos referentes à operação são efectuados através de conta bancária específica para o efeito;
+
+j) Apresentar à autoridade de gestão, três anos após o recebimento integral dos apoios, um relatório de avaliação sobre os resultados da operação, sempre que tal seja contratualmente previsto;
+
+l) Cumprir as normas comunitárias aplicáveis aos investimentos em questão;
+
+m) Se aplicável, adquirir, no prazo máximo de 24 meses a contar da data de celebração do contrato de financiamento, a aptidão e competência profissional adequada, bem como a formação complementar de interesse relevante para o exercício das actividades da exploração agrícola.
+
+2 - Os beneficiários dos apoios devem possuir o registo da exploração no Sistema de Identificação Parcelar (SIP).
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 8.º — Forma, nível e limites do apoio
+
+1 - O apoio previsto no presente Regulamento é atribuído sob a forma de subsídio não reembolsável.
+
+2 - Os níveis e limites do apoio são fixados no aviso de abertura ou anúncio, não podendo ultrapassar os níveis máximos estabelecidos no Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 6.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 
 ### Capítulo II — Procedimento
 
-#### Artigo 9.º — Apresentação dos pedidos de apoio
+#### Artigo 9.º — Despesas elegíveis e não elegíveis
 
-1 - Ao abrigo do disposto na alínea a) do n.º 2 do artigo 6.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, os pedidos de apoio são submetidos nos seguintes períodos:
+1 - Para a determinação do valor do investimento elegível, as despesas elegíveis e não elegíveis são, designadamente, as constantes do anexo ii, considerando, para a transformação e comercialização dos produtos agrícolas da exploração, os sectores de actividades (CAE) aí mencionados.
 
-a) De 1 a 31 de Janeiro;
+2 - Para a determinação do valor do investimento do plano empresarial (VIPE), as despesas elegíveis são, designadamente, as constantes dos anexos ii e iii.
 
-b) De 1 a 30 de Abril;
-
-c) De 1 a 31 de Julho;
-
-d) De 1 a 31 de Outubro.
-
-2 - Para o ano de 2008, excepcionalmente, os pedidos de apoio ao prémio à primeira instalação são submetidos nos seguintes períodos:
-
-a) De 12 de Maio a 25 de Julho;
-
-b) De 1 de Setembro a 31 de Outubro;
-
-c) De 1 de Novembro a 31 de Dezembro.
-
-3 - A apresentação dos pedidos efectua-se através de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e estão sujeitos a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de apoio.
-
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1162/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2009-491192), em vigor a partir de 2009-10-03.*
 - *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1229-A/2008 - Diário da República n.º 208/2008, 1º Suplemento, Série I de 2008-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1229-a-2008-198293), com efeitos a partir de 2008-05-10.*
 - *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 496-A/2008 - Diário da República n.º 119/2008, 1º Suplemento, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/496-a-2008-315340), em vigor a partir de 2008-05-10.*
 
-#### Artigo 10.º — Análise e decisão dos pedidos de apoio
+#### Artigo 10.º — Critérios de selecção dos pedidos de apoio
 
-1 - As direcções regionais de agricultura e pescas (DRAP) analisam e emitem parecer sobre os pedidos de apoio, do qual consta a apreciação do cumprimento dos critérios de elegibilidade dos beneficiários, bem como a aplicação dos factores referidos no artigo 8.º
+1 - Os pedidos de apoio que cumpram os critérios de elegibilidade aplicáveis são avaliados em função do resultado da respectiva valia do plano empresarial (VPE), calculada de acordo com os factores e a fórmula constantes do anexo iv.
 
-2 - São solicitados aos candidatos, quando se justifique, pelas DRAP, os documentos exigidos no formulário do pedido ou elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta, fundamento para a não aprovação do pedido.
+2 - A alteração dos critérios de selecção referidos no n.º 1, aprovada em conformidade com o procedimento legalmente previsto, é divulgada no sítio do PRODER, em www.proder.pt.
 
-3 - Sem prejuízo do disposto no n.º 2, o parecer referido no n.º 1 é emitido num prazo máximo de 40 dias úteis a contar do termo do período de apresentação dos pedidos de apoio, sendo remetido à autoridade de gestão.
-
-4 - O secretariado técnico avalia a uniformidade de aplicação dos critérios de selecção em função do princípio da coesão territorial e hierarquiza os pedidos de acordo com a pontuação obtida no cálculo da VJA até ao limite da dotação orçamental, privilegiando, em caso de empate, os pedidos com VPE superior e, entre estes, os que primeiro tenham sido apresentados.
-
-5 - Os pedidos de apoio são objecto de decisão pelo gestor, após audição da comissão de gestão, sendo a mesma comunicada aos candidatos pelas DRAP, no prazo máximo de 10 dias úteis a contar da data de recepção do parecer previsto no n.º 3.
-
-6 - Se o plano empresarial previsto no n.º 2 do artigo 5.º incluir investimentos inseridos em pedido de apoio à acção n.º 1.1.1, «Modernização e capacitação das empresas», o referido pedido deverá ser apresentado em simultâneo com o pedido de apoio objecto da presente portaria.
-
-7 - No caso previsto no número anterior, a decisão do pedido ao prémio à primeira instalação depende da aprovação do pedido apresentado à acção n.º 1.1.1, «Modernização e capacitação das empresas», quando o jovem agricultor também se tenha candidatado a esta, sendo, neste caso, o prazo referido no n.º 5 contado a partir da data de decisão adoptada naquela acção.
-
-8 - No caso previsto nos n.os 6 e 7 do presente artigo, os prazos aplicáveis à apreciação e decisão dos pedidos à acção n.º 1.1.1 são os previstos nos n.os 3 e 5 do presente artigo.
-
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 6.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 - *Alterado pelo/a Artigo 4.º do/a [Portaria n.º 666/2009 - Diário da República n.º 116/2009, Série I de 2009-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/666-2009-494776), em vigor a partir de 2009-06-19.*
 
-#### Artigo 11.º — Transição de pedidos
+#### Artigo 11.º — Apresentação dos pedidos de apoio
 
-Os pedidos de apoio que tenham sido objecto de parecer favorável e que não tenham sido aprovados por insuficiência orçamental transitam automaticamente para o período de submissão de pedidos seguinte ao da data da respectiva decisão, sendo definitivamente recusados caso não obtenham aprovação durante dois períodos consecutivos.
+1 - Os pedidos de apoio são submetidos, ao abrigo do disposto no artigo 6.º do Decreto-Lei n.º 37-A/2008, de 5 de Março, na modalidade de concurso, de período definido ou de período contínuo, consoante decisão do gestor, sendo os respectivos períodos de abertura divulgados pela autoridade de gestão com uma antecedência não inferior a 10 dias seguidos relativamente ao início do prazo de submissão.
 
-#### Artigo 12.º — Contrato de financiamento
+2 - A apresentação dos pedidos efectua-se através de formulário electrónico disponível no sítio da Internet do PRODER, em www.proder.pt, e está sujeita a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de apoio.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 6.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
+
+#### Artigo 12.º — Avisos de abertura e anúncios
+
+1 - Os avisos de abertura dos concursos e os anúncios dos períodos de apresentação dos pedidos de apoio são aprovados pelo gestor, após audição da comissão de gestão, e indicam, nomeadamente, o seguinte:
+
+a) Os objectivos e as prioridades visadas;
+
+b) A tipologia das operações a apoiar;
+
+c) A área geográfica elegível;
+
+d) O prazo para apresentação dos pedidos de apoio;
+
+e) A dotação orçamental a atribuir;
+
+f) Os níveis e limites dos apoios a conceder, respeitando o disposto no artigo 8.º;
+
+g) Os critérios de selecção e respectivos factores e fórmulas, em função dos objectivos e prioridades fixados.
+
+2 - Os avisos de abertura ou os anúncios dos períodos de apresentação são divulgados em www.proder.pt e publicitados em dois órgãos de comunicação social.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 13.º — Análise e decisão dos pedidos de apoio
+
+1 - As direcções regionais de agricultura e pescas (DRAP) analisam e emitem parecer sobre os pedidos de apoio, do qual consta a apreciação do cumprimento dos critérios de elegibilidade do beneficiário e da operação, bem como a aplicação dos critérios referidos no artigo 10.º
+
+2 - São solicitados aos candidatos, quando se justifique, pelas DRAP, os documentos exigidos no formulário do pedido ou elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta fundamento para a não aprovação do pedido.
+
+3 - O parecer referido no n.º 1 é emitido num prazo máximo de 60 dias úteis a contar da data de apresentação dos pedidos de apoio e remetido à autoridade de gestão.
+
+4 - O secretariado técnico avalia a uniformidade de aplicação dos critérios de selecção em função do princípio da coesão territorial até ao limite da dotação orçamental disponível.
+
+5 - Os pedidos de apoio são objecto de decisão pelo gestor, após audição da comissão de gestão, sendo a mesma comunicada aos candidatos pelas DRAP, no prazo máximo de 15 dias úteis a contar da data de recepção do parecer previsto no n.º 3.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 4.º do/a [Portaria n.º 666/2009 - Diário da República n.º 116/2009, Série I de 2009-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/666-2009-494776), em vigor a partir de 2009-06-19.*
+
+#### Artigo 14.º — Readmissão de pedidos de apoio
+
+Os pedidos de apoio que tenham sido objecto de parecer favorável e que não tenham sido aprovados por insuficiência orçamental podem, mediante decisão do gestor, ser aprovados em caso de disponibilidade orçamental, de acordo com a hierarquização obtida no respectivo concurso ou período.
+
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 4.º do/a [Portaria n.º 666/2009 - Diário da República n.º 116/2009, Série I de 2009-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/666-2009-494776), em vigor a partir de 2009-06-19.*
+
+#### Artigo 15.º — Contrato de financiamento
 
 1 - A concessão do apoio é formalizada em contrato escrito, a celebrar entre o beneficiário e o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.)
 
 2 - O IFAP, I. P., envia o contrato de financiamento ao beneficiário, no prazo de 10 dias úteis a contar da data de recepção da decisão do gestor, o qual dispõe de 20 dias úteis para devolução do mesmo devidamente firmado, sob pena de caducidade do direito à celebração do contrato, nos termos do disposto no n.º 6 do artigo 10.º do Decreto-Lei n.º 37-A/2008, de 5 de Março.
 
-#### Artigo 13.º — Pagamento
-
-1 - A apresentação dos pedidos de pagamento efectua-se através de formulário electrónico disponível no sítio da Internet do IFAP, I. P., em www.ifap.pt, os quais estão sujeitos a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de pagamento.
-
-2 - Os pedidos de pagamento devem ser apresentados de acordo com o seguinte:
-
-a) 80 % do valor do prémio até 10 dias úteis após a celebração do contrato de financiamento;
-
-b) 20 % do valor do prémio após 36 meses a contar da data da celebração do contrato de financiamento, condicionado ao cumprimento das etapas e metas definidas no plano empresarial.
-
-3 - Para efeitos de pagamento ao beneficiário, o secretariado técnico verifica a existência de dotação orçamental, que comunica ao IFAP, I. P.
-
-4 - O pagamento do apoio é efectuado pelo IFAP, I. P., por transferência bancária, nos termos das cláusulas contratuais, no prazo máximo de 10 dias úteis após a emissão da respectiva autorização.
-
-- *Alterado pelo/a Artigo 4.º do/a [Portaria n.º 666/2009 - Diário da República n.º 116/2009, Série I de 2009-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/666-2009-494776), em vigor a partir de 2009-06-19.*
-
-#### Artigo 14.º — Controlo
-
-1 - O cumprimento das obrigações previstas nas alíneas a) e b) do n.º 1 do artigo 6.º está sujeito a controlo, até cinco anos após a data de celebração do contrato.
-
-2 - Para além do disposto no número anterior, a operação está sujeita a controlo até 24 meses após o pagamento final.
-
-- *Alterado pelo/a Artigo 4.º do/a [Portaria n.º 666/2009 - Diário da República n.º 116/2009, Série I de 2009-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/666-2009-494776), em vigor a partir de 2009-06-19.*
-
-#### Artigo 15.º — Reduções e exclusões
-
-1 - Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis ao beneficiário as reduções e as exclusões previstas no Regulamento (CE) n.º 1975/2006, da Comissão, de 7 de Dezembro.
-
-2 - Em caso de incumprimento das metas físicas previstas no plano empresarial, face às efectivamente realizadas cinco anos após a data de celebração do contrato de financiamento, o apoio pode ser recuperado, de forma proporcional ao grau de incumprimento detectado, quando este seja superior a 5 %.
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 
 ### Capítulo III — Disposição transitória
 
 #### Artigo 16.º — Pedidos de apoio apresentados em 2008
 
-Para os pedidos de apoio do ano de 2008, a instalação dos candidatos que sejam jovens agricultores à data de apresentação do pedido pode ter ocorrido após 1 de Janeiro de 2007.
+*(Revogado)* — *Revogado pelo/a Artigo 38.º do/a Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27, em vigor a partir de 2010-08-28.*
+
+#### Artigo 17.º — Execução das operações
+
+1 - Os prazos máximos para os beneficiários iniciarem e concluírem a execução física das operações são, respectivamente, de 6 e 24 meses contados a partir da data da assinatura do contrato de financiamento.
+
+2 - Em casos excepcionais e devidamente justificados, o gestor pode autorizar a prorrogação dos prazos estabelecidos no n.º 1.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 18.º — Apresentação dos pedidos de pagamento
+
+1 - A apresentação dos pedidos de pagamento efectua-se através de formulário electrónico disponível no sítio da Internet do IFAP, I. P., em www.ifap.pt, os quais estão sujeitos a confirmação por via electrónica, considerando-se a data de envio como a data de apresentação do pedido de pagamento.
+
+2 - O prémio à instalação é pago, na totalidade, após a celebração do contrato de financiamento, mediante a apresentação do respectivo pedido de pagamento.
+
+3 - O pagamento do apoio ao investimento está condicionado à apresentação de pedidos de pagamento reportados às despesas efectivamente realizadas e pagas e ao cumprimento do disposto nos números seguintes.
+
+4 - Apenas são aceites os pedidos de pagamentos relativos a despesas efectuadas por transferência bancária, débito em conta ou cheque, comprovados por extracto bancário, nos termos previstos nas cláusulas contratuais e nos números seguintes.
+
+5 - Quando previsto no contrato de financiamento, pode ser apresentado um pedido de pagamento a título de adiantamento sobre o valor do investimento, mediante a constituição de caução correspondente a 110 % do montante do adiantamento.
+
+6 - O pagamento é proporcional à realização do investimento elegível, nos termos das condições contratuais, devendo o montante da última prestação representar, pelo menos, 20 % da despesa total elegível da operação e o seu pagamento ser condicionado à conclusão da formação, quando prevista no plano empresarial.
+
+7 - Sem prejuízo do disposto no n.º 2, podem ser apresentados até quatro pedidos de pagamento por operação.
+
+8 - Nas operações sujeitas a licenciamento, o último pagamento do apoio só pode ser efectuado quando o beneficiário demonstrar ser detentor de alvará de licença de utilização actualizado, nos termos da legislação aplicável.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 19.º — Análise dos pedidos de pagamento
+
+1 - As DRAP analisam os pedidos de pagamento e emitem o relatório de análise, no prazo máximo de 30 dias úteis a contar da data da apresentação dos pedidos. 2 - Podem ser solicitados aos beneficiários elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta fundamento para a não aprovação do pedido.
+
+3 - Do relatório de análise referido no n.º 1 resulta o apuramento da despesa elegível, o montante a pagar ao beneficiário e a validação da despesa constante do respectivo pedido de pagamento.
+
+4 - Os critérios de realização das visitas ao local da operação durante o seu período de execução são definidos de acordo com o disposto no Regulamento (UE) n.º 65/2011, da Comissão, de 27 de Janeiro.
+
+5 - Para efeitos de pagamento ao beneficiário, as DRAP comunicam a validação da despesa ao IFAP, I. P.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 20.º — Pagamentos
+
+Os pagamentos dos apoios são efectuados pelo IFAP, I. P., por transferência bancária, para a conta referida na alínea i) do n.º 1 do artigo 7.º, nos termos das cláusulas contratuais, no prazo máximo de 10 dias úteis após a emissão da autorização de despesa.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 21.º — Controlo
+
+1 - A operação está sujeita a acções de controlo a partir da data da celebração do contrato de financiamento, nos termos previstos no Regulamento (UE) n.º 65/2011, da Comissão, de 27 de Janeiro, nomeadamente para verificação do respeito do n.º 1 do artigo 72.º do Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de Setembro.
+
+2 - As acções de controlo podem ser efectuadas sem aviso prévio, sendo o beneficiário notificado para se pronunciar no prazo de 10 dias úteis sobre o respectivo relatório da visita.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 22.º — Reduções e exclusões
+
+1 - Em caso de incumprimento ou qualquer irregularidade detectada, nomeadamente no âmbito dos controlos realizados, são aplicáveis ao beneficiário as reduções e as exclusões previstas no Regulamento (UE) n.º 65/2011, da Comissão, de 27 de Janeiro.
+
+2 - Em caso de incumprimento do plano empresarial, o prémio à instalação pode ser recuperado, de forma proporcional ao grau de incumprimento detectado, quando este seja superior a 5 %.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+
+#### Artigo 23.º
+
+Nos pedidos de apoio apresentados até 31 de Agosto de 2011, são elegíveis as despesas das operações anteriores à respectiva apresentação, desde que efectuadas a partir de 1 de Julho de 2010.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 
 ### Anexo I — Requisitos mínimos de aptidão e competência profissional adequada
 
@@ -234,11 +364,11 @@ c) Componente prática em contexto empresarial, sessenta horas.
 
 a) Formação de gestão da empresa agrícola, quarenta e cinco horas;
 
-b) Formação específica para a orientação produtiva da instalação, sessenta horas.
+b) Formação específica para a orientação produtiva da instalação, até sessenta horas.
 
 4 - Candidatos com escolaridade inferior ao 12.º ano, sendo que esta escolaridade é de componente agrícola, mas sem experiência no sector agrícola de pelo menos três anos:
 
-a) Formação específica para a orientação produtiva da instalação, sessenta horas;
+a) Formação específica para a orientação produtiva da instalação, até sessenta horas;
 
 b) Formação de gestão da empresa agrícola, quarenta e cinco horas;
 
@@ -256,84 +386,78 @@ c) Componente prática em contexto empresarial, sessenta horas.
 
 a) Formação de gestão da empresa agrícola, quarenta e cinco horas.
 
-7 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4 e 5, de áreas de formação não agrícola [doutoramento, mestrado, licenciatura, bacharelato, curso de especialização tecnológica (CET), técnico de nível 3] e sem experiência agrícola de pelo menos três anos:
+7 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4, 5, 6, 7 e 8, de áreas de formação não agrícola [doutoramento, mestrado, licenciatura, bacharelato, curso de especialização tecnológica (CET), técnico de nível 3] e sem experiência agrícola de pelo menos três anos:
 
 a) Aplicável de acordo com o referencial do n.º 1.
 
-8 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4 e 5, de áreas de formação não agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3), com experiência no sector agrícola de pelo menos três anos.
+8 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4, 5, 6, 7 e 8, de áreas de formação não agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3), com experiência no sector agrícola de pelo menos três anos:
 
 a) Aplicável de acordo com o referencial do n.º 2.
 
-9 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4 e 5, de áreas de formação não agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3), com experiência no sector de pelo menos três anos e experiência de pelo menos três anos na área de investimento.
+9 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4, 5, 6, 7 e 8, de áreas de formação não agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3), com experiência no sector de pelo menos três anos e experiência de pelo menos três anos na área de investimento:
 
 a) Aplicável de acordo com o n.º 6.
 
-10 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4 e 5, de áreas de formação agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3) ou curso de empresário agrícola homologado pelo Ministério da Agricultura, do Desenvolvimento Rural e das Pescas (MADRP), independentemente dos níveis de experiência - reúnem os requisitos de aptidão e competência profissional adequada, não sendo necessária formação obrigatória.
+10 - Candidatos com escolaridade de nível igual ou superior ao 12.º ano e níveis de qualificação 3, 4, 5, 6, 7 e 8, de áreas de formação agrícola (doutoramento, mestrado, licenciatura, bacharelato, CET, técnico de nível 3) ou curso de empresário agrícola homologado pelo Ministério da Agricultura, do Desenvolvimento Rural e das Pescas (MADRP), independentemente dos níveis de experiência - reúnem os requisitos de aptidão e competência profissional adequada, não sendo necessária formação obrigatória.
 
 11 - Candidatos com curso de empresário agrícola homologado pelo MADRP, independentemente dos níveis de escolaridade e dos níveis de experiência - reúnem os requisitos de aptidão e competência profissional adequada, não sendo necessária formação obrigatória.
 
-### Anexo II — Viabilidade económica da exploração agrícola em primeira instalação
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 
-(a que se refere o n.º 2 do artigo 5.º)
+### Anexo II — Despesas elegíveis e não elegíveis e sectores de actividades
 
-A viabilidade económica da exploração expressa-se pela verificação conjunta das seguintes expressões:
+(a que se refere o n.º 1 do artigo 9.º)
 
-I - REL (igual ou maior que) SMN
+Despesas elegíveis
 
-II - VALcf/UTA (igual ou maior que) 1,5 x SMN
+Os indicadores de custo unitário, por hora e por formando, em matéria de formação de iniciativa individual e de participações individuais, estão definidos na Portaria n.º 596-D/2008, de 8 de Julho.
 
-III - VALinv (maior que) 0
+(ver documento original)
 
-onde:
+Despesas não elegíveis
 
-REL - rendimento empresarial líquido;
+(ver documento original)
 
-SMN - salário mínimo nacional;
+Sectores abrangidos para a transformação e comercialização
 
-VALcf - valor acrescentado líquido a custo de factores;
+Transformação dos produtos agrícolas provenientes da própria exploração cujo produto final se enquadre nas actividades que constam no quadro seguinte, bem como a sua comercialização.
 
-UTA - unidade de trabalho ano;
+Sectores industriais enquadrados no PRODER (CAE constantes do Decreto-Lei n.º 381/2007, de 14 de Novembro)
 
-VALinv - valor actualizado líquido do investimento.
+(ver documento original)
 
-A expressão referida em iii é aplicável quando o plano empresarial preveja investimentos a realizar.
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
+- *Alterado pelo/a Artigo 38.º do/a [Portaria n.º 814/2010 - Diário da República n.º 167/2010, Série I de 2010-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948), em vigor a partir de 2010-08-28.*
 
 ### Anexo III — Cálculo da valia dos jovens agricultores
 
-(a que se refere o artigo 8.º)
+(a que se refere o n.º 2 do artigo 9.º)
 
-A valia dos jovens agricultores (VJA) é obtida por aplicação da seguinte fórmula:
+Despesas elegíveis para a determinação do VIPE
 
-VJA = 0,60 VPE + 0,40 VPF
+Para além de todas as despesas elegíveis no âmbito do investimento (anexo ii), são também elegíveis, nomeadamente, as seguintes despesas:
 
-na qual:
+1) Compra de animais;
 
-VPE - valia do plano empresarial;
+2) Aquisição de prédios rústicos e terrenos;
 
-VPF - valia do plano de formação.
+3) Aquisição de participações sociais em cooperativas ou outras formas de organização de produtores;
 
-Os pedidos de instalação que tenham uma VJA inferior a 4 não são aprovados.
+4) Aquisição de direitos de produção agrícola.
 
-As pontuações atribuídas às duas componentes do VJA são atribuídas da seguinte forma:
-
-I - Quanto à valia do plano empresarial:
-
-Produção de produtos estratégicos - 2;
-
-Utilização de energias renováveis - 2;
-
-Aumento do volume de vendas (maior que 20 %) - 2;
-
-VALcf/UTA (maior que) 2 SMN - 2;
-
-Análise SWOT detalhada e consistente - 2;
-
-Metas e objectivos de acordo com análise SWOT - 2.
-
-II - Quanto à valia do plano de formação:
-
-Formação adequada - 4;
-
-Formação complementar de interesse relevante para o exercício da actividade agrícola - 4.
-
+- *Alterado pelo/a Artigo 1.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*
 - *Alterado pelo/a Artigo 2.º do/a [Portaria n.º 496-A/2008 - Diário da República n.º 119/2008, 1º Suplemento, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/496-a-2008-315340), em vigor a partir de 2008-05-10.*
+
+### Anexo IV — Cálculo da valia do plano empresarial
+
+(a que se refere o artigo 10.º)
+
+A valia do plano empresarial (VPE) é obtida por aplicação da seguinte fórmula: VPE = L + VA + NQ na qual:
+
+a) A localização (L) valoriza a contribuição da instalação de jovens agricultores em zonas desfavorecidas;
+
+b) A valia ambiental (VA) valoriza os benefícios ambientais dos investimentos;
+
+c) O nível de qualificação (NQ) valoriza a qualificação do beneficiário na área agrícola.
+
+- *Aditado pelo/a Artigo 2.º do/a [Portaria n.º 184/2011 - Diário da República n.º 87/2011, Série I de 2011-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/184-2011-287108), em vigor a partir de 2011-05-06.*

@@ -12,7 +12,7 @@ text_version: "consolidado"
 last_amended: 2010-10-26
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-169471775"
 original_pdf: "https://files.diariodarepublica.pt/1s/2010/08/16700/0371103759.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Altera os Regulamentos de Aplicação das Medidas do PRODER"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-814-2010"
@@ -197,7 +197,7 @@ Os pedidos de apoio que tenham sido objecto de parecer favorável e que não ten
 
 ## Capítulo XXVI — Alteração ao Regulamento de Aplicação da Acção n.º 4.3.2, «Serviços de Apoio às Empresas», aprovado pela Portaria n.º 813/2009, de 28 de Julho
 
-### Artigo 32.º
+### Artigo 32.º — Alteração ao Regulamento aprovado pela Portaria n.º 813/2009, de 28 de Julho
 
 Os artigos 7.º, 9.º, 11.º, 12.º, 13.º, 14.º, 15.º, 18.º e 19.º e o anexo iii do Regulamento de Aplicação da Acção n.º 4.3.2, «Serviços de Apoio às Empresas», aprovado pela Portaria n.º 813/2009, de 28 de Julho, passam a ter a seguinte redacção:
 

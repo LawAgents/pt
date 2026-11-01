@@ -9,10 +9,10 @@ date: 2000-11-18
 issuer: "Ministério do Trabalho e da Solidariedade"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2025-05-06
+last_amended: 2026-10-22
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-137784327"
 original_pdf: "https://files.diariodarepublica.pt/1s/2000/11/267a00/65886593.pdf"
-retrieved: 2026-10-25
+retrieved: 2026-11-01
 summary: "Regula a protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "decreto-lei-301-2000"
@@ -39,11 +39,31 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-## Artigo 1.º — Objecto
+## Capítulo I — Objeto e âmbito de aplicação
 
-O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 90/394/CEE, do Conselho, de 28 de Junho, alterada pelas Directivas n.os 97/42/CE, do Conselho, de 27 de Junho, e 1999/38/CE, do Conselho, de 29 de Abril, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho.
+- *Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 
-## Artigo 2.º — Âmbito
+### Artigo 1.º — Objecto
+
+1 - O presente decreto-lei estabelece as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde decorrentes da exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho.
+
+2 - O presente decreto-lei assegura o cumprimento da [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da [Diretiva 90/394/CEE](https://data.europa.eu/eli/dir/1990/394/oj?locale=pt) do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
+
+a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+
+b) [Diretiva (UE) 2017/2398](https://data.europa.eu/eli/dir/2017/2398/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+
+c) [Diretiva (UE) 2019/130](https://data.europa.eu/eli/dir/2019/130/oj?locale=pt) do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+
+d) [Diretiva (UE) 2019/983](https://data.europa.eu/eli/dir/2019/983/oj?locale=pt) do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+
+e) [Diretiva (UE) 2022/431](https://data.europa.eu/eli/dir/2022/431/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de março de 2022, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+
+f) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+### Artigo 2.º — Âmbito
 
 1 - O presente decreto-lei é aplicável às situações em que os trabalhadores estão ou podem estar expostos a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho, no âmbito das atividades definidas no regime jurídico da promoção da segurança e saúde no trabalho.
 
@@ -51,14 +71,25 @@ O presente diploma transpõe para a ordem jurídica interna a Directiva n.º 90/
 
 3 - Nas atividades em que haja risco de exposição ao amianto, são aplicáveis as medidas de proteção previstas no regime jurídico relativo à proteção sanitária dos trabalhadores contra os riscos de exposição ao amianto durante o trabalho, salvo na parte em que o presente diploma for mais favorável à segurança e à saúde dos trabalhadores.
 
-4 - (Revogado).
+4 - (Revogado.)
 
 5 - O disposto pelo n.º 1 inclui os trabalhos suscetíveis de provocar exposição a qualquer substância ou mistura que preencha os requisitos de classificação referidos nas alíneas a) a c) do n.º 1 do artigo 3.º, e que integre a composição dos medicamentos.
 
-- *Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
+6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
+
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+- *Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03.*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 3.º — Definições
+## Capítulo II — Exposição a agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução
+
+- *Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+### Secção I — Disposições gerais
+
+- *Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+#### Artigo 3.º — Definições
 
 1 - Para efeitos do presente diploma, entende-se por:
 
@@ -78,7 +109,7 @@ g) «Valor-limite biológico», o limite de concentração no meio biológico ad
 
 h) «Vigilância da saúde», o exame de um trabalhador com o objetivo de determinar o seu estado de saúde relacionado com a exposição, no local de trabalho, a agentes cancerígenos, mutagénicos específicos ou a substâncias tóxicas para a reprodução específicas.
 
-2 - São ainda considerados como cancerígenos as substâncias, as misturas, os trabalhos e os processos seguintes:
+2 - São ainda considerados como agentes cancerígenos ou mutagénicos as substâncias, as misturas, os trabalhos e os processos seguintes:
 
 a) Fabrico de auramina;
 
@@ -90,7 +121,7 @@ d) Processo de ácido forte durante o fabrico do álcool isopropílico;
 
 e) Trabalhos que impliquem a exposição a poeira de madeira de folhosas;
 
-f) As substâncias ou as misturas que se libertem nos processos referidos nas alíneas anteriores.
+f) As substâncias ou as misturas que se libertem nos processos referidos nas alíneas anteriores;
 
 g) Trabalhos que impliquem a exposição a poeira sílica cristalina respirável resultante de um processo de trabalho;
 
@@ -98,16 +129,17 @@ h) Trabalhos que impliquem a exposição cutânea a óleos minerais, que tenham 
 
 i) Trabalhos que impliquem a exposição a emissões de gases de escape dos motores diesel.
 
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 4.º — Avaliação do risco
+#### Artigo 4.º — Avaliação do risco
 
 1 - Nas atividades suscetíveis de apresentar risco de exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução, o empregador deve avaliar o risco para a segurança e a saúde dos trabalhadores, determinando para os postos de trabalho:
 
 a) A natureza, o grau e o tempo de exposição ao agente cancerígeno, mutagénico ou a substância tóxica para a reprodução;
 
-b) A concentração do agente cancerígeno, mutagénico ou da substância tóxica para a reprodução na atmosfera do local de trabalho, considerando os valores-limite de exposição profissional constantes do anexo i ao presente decreto-lei, de acordo com as normas e especificações técnicas na área da segurança e saúde no trabalho relativas, nomeadamente, a metodologias, procedimentos e critérios de amostragem, no âmbito do sistema português da qualidade;
+b) A concentração do agente cancerígeno, mutagénico ou da substância tóxica para a reprodução na atmosfera do local de trabalho, considerando os valores-limite de exposição profissional constantes do anexo i ao presente decreto-lei, de acordo com métodos publicados em bibliografia técnica ou normas aplicáveis à área da segurança e saúde no trabalho, implementados e validados por laboratórios de ensaio de acordo com os requisitos definidos no âmbito do sistema português da qualidade.
 
 2 - A avaliação do risco deve ser repetida de três em três meses:
 
@@ -129,15 +161,16 @@ d) Atender às informações relativas à segurança e saúde constantes da resp
 
 e) Ter em conta o estado de saúde do trabalhador exposto e as suas características individuais;
 
-f) Considerar as recomendações dos organismos competentes no domínio da segurança e da saúde no trabalho.
+f) Considerar as recomendações dos organismos competentes no domínio da segurança e da saúde no trabalho;
 
 g) Considerar a possibilidade de não existir um nível seguro de exposição às substâncias referidas no n.º 5 do artigo 5.º, para efeitos de adoção pelo empregador de medidas adequadas para garantir a saúde dos trabalhadores;
 
 4 - (Revogado.)
 
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 4.º-A — Ultrapassagem do valor-limite de exposição profissional
+#### Artigo 4.º-A — Ultrapassagem do valor-limite de exposição profissional
 
 1 - Quando a determinação da concentração do agente cancerígeno, mutagénico ou da substância tóxica para a reprodução na atmosfera do local de trabalho revele a sujeição de algum trabalhador a um valor de exposição profissional superior ao valor-limite de exposição profissional indicado no anexo i ao presente decreto-lei, o empregador:
 
@@ -154,7 +187,7 @@ b) Procede a nova determinação da concentração do agente cancerígeno, mutag
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04*
 - *Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 5.º — Substituição e redução de agentes cancerígenos, mutagénicos ou de substâncias tóxicas para a reprodução
+#### Artigo 5.º — Substituição e redução de agentes cancerígenos, mutagénicos ou de substâncias tóxicas para a reprodução
 
 1 - O empregador deve evitar ou reduzir a utilização de agentes cancerígenos, mutagénicos ou de substâncias tóxicas para a reprodução, substituindo-os por substâncias, misturas ou processos que, nas condições de utilização, não sejam perigosos ou impliquem menor risco para a segurança e a saúde dos trabalhadores.
 
@@ -172,7 +205,7 @@ b) Procede a nova determinação da concentração do agente cancerígeno, mutag
 
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 6.º — Redução dos riscos de exposição
+#### Artigo 6.º — Redução dos riscos de exposição
 
 Nas situações em que sejam utilizados agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução, para além dos procedimentos referidos no artigo anterior, o empregador deve aplicar conjuntamente as seguintes medidas:
 
@@ -204,7 +237,7 @@ n) Meios seguros de recolha, armazenagem e remoção dos resíduos pelos trabalh
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2025 - Diário da República n.º 86/2025, Série I de 2025-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2025-916914752), em vigor a partir de 2025-06-02*
 
-## Artigo 7.º — Medidas de higiene e protecção individual
+#### Artigo 7.º — Medidas de higiene e protecção individual
 
 Sem prejuízo do disposto em matéria de obrigações gerais do empregador de informação e consulta dos trabalhadores, previstas no regime jurídico da promoção da segurança e saúde no trabalho, nas atividades em que exista risco de contaminação por agentes cancerígenos, mutagénicos ou por substâncias tóxicas para a reprodução, o empregador deve tomar medidas para:
 
@@ -218,10 +251,10 @@ d) Selecionar, utilizar, manter e eliminar os equipamentos de proteção individ
 
 e) (Revogada.)
 
-- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03.*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 8.º — Informação das autoridades competentes
+#### Artigo 8.º — Informação das autoridades competentes
 
 1 - Se o resultado da avaliação revelar a existência de riscos para a segurança e a saúde dos trabalhadores, o empregador deve conservar e manter disponíveis as informações sobre:
 
@@ -244,7 +277,7 @@ b) O resultado de investigações que promova sobre a substituição e redução
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 9.º — Exposição imprevisível ou acidental
+#### Artigo 9.º — Exposição imprevisível ou acidental
 
 Nas situações imprevisíveis ou acidentais em que os trabalhadores possam estar sujeitos a uma exposição anormal, o empregador deve informar os trabalhadores e os seus representantes desse facto e tomar, até ao restabelecimento da situação normal, as seguintes medidas:
 
@@ -256,7 +289,7 @@ c) Impedir a exposição permanente e limitá-la ao estritamente necessário par
 
 d) Impedir que os trabalhadores não protegidos permaneçam na área afectada.
 
-## Artigo 10.º — Exposição regular ou previsível
+#### Artigo 10.º — Exposição regular ou previsível
 
 Nas actividades em que seja previsível um aumento significativo de exposição, nomeadamente a manutenção, em que já não seja possível a aplicação de medidas técnicas preventivas suplementares para limitar a exposição, o empregador deve:
 
@@ -270,11 +303,11 @@ d) Tomar as medidas adequadas para que as zonas onde decorrem essas actividades 
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 11.º — Acesso às zonas de risco
+#### Artigo 11.º — Acesso às zonas de risco
 
 O empregador deve assegurar que o acesso às zonas onde decorrem actividades que apresentem risco seja limitado aos trabalhadores que nelas tenham de entrar por causa das suas funções.
 
-## Artigo 12.º — Vigilância da saúde
+#### Artigo 12.º — Vigilância da saúde
 
 1 - Sem prejuízo das obrigações gerais em matéria de exames de saúde previstas no regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela Lei n.º 102/2009, de 10 de setembro, na sua redação atual, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos ou ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição profissional a agente cancerígeno, mutagénico ou a substância tóxica para a reprodução.
 
@@ -335,11 +368,23 @@ d) Transferir os registos clínicos e outros elementos informativos do trabalhad
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-# Artigo 12.º-A — Valores-limite biológicos e medidas de vigilância médica
+#### Artigo 12.º-A — Valores-limite biológicos e medidas de vigilância médica
 
 Sempre que seja indicado no anexo ii ao presente decreto-lei um valor-limite biológico relativamente a um agente cancerígeno ou mutagénico ou a uma substância tóxica para reprodução a que o trabalhador esteja exposto ou potencialmente exposto, a vigilância de saúde deve incluir obrigatoriamente o respetivo controlo biológico.
 
-## Artigo 13.º — Formação dos trabalhadores
+#### Artigo 12.º-B — Ultrapassagem do valor-limite biológico
+
+1 - Sempre que, através do controlo biológico de trabalhador exposto a agente cancerígeno, mutagénico ou substância tóxica para a reprodução, seja detetada a ultrapassagem do valor-limite biológico definido no anexo ii, o empregador identifica as causas da situação e aplica, de imediato, as medidas adequadas, nomeadamente as referidas nos artigos 5.º, 6.º e 7.º
+
+2 - As medidas a que se refere o número anterior podem incluir o afastamento do trabalhador afetado do posto de trabalho com exposição ao agente cancerígeno, mutagénico ou substância tóxica para a reprodução, e a sua colocação provisória noutro posto de trabalho isento desse risco.
+
+3 - O trabalhador que se encontre na situação prevista no n.º 1 deve ser submetido no prazo de três meses a novo controlo biológico, não podendo regressar ao seu posto de trabalho inicial, nem a outro que envolva risco de exposição igual ou superior, caso o resultado continue a indicar um valor superior ao valor-limite biológico.
+
+4 - A colocação do trabalhador em posto de trabalho que apresente um risco de exposição menor só pode efetivar-se após parecer favorável do médico do trabalho responsável pela vigilância da saúde.
+
+- *Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+#### Artigo 13.º — Formação dos trabalhadores
 
 1 - O empregador deve assegurar a formação adequada e suficiente dos trabalhadores e dos seus representantes para a segurança e saúde no trabalho, antes do início de uma atividade profissional que implique exposição, ou potencial exposição, a agentes cancerígenos, mutagénico ou substâncias tóxicas para a reprodução, que inclua todos os dados disponíveis sobre:
 
@@ -363,7 +408,7 @@ c) Periodicamente repetida noutros contextos, se necessário.
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2024-898867718), em vigor a partir de 2025-01-02 00:00:00.*
 
-## Artigo 14.º — Informação dos trabalhadores
+#### Artigo 14.º — Informação dos trabalhadores
 
 1 - O empregador deve, sem prejuízo das suas responsabilidades, fornecer aos trabalhadores e aos seus representantes informações relativas à aplicação das medidas previstas no presente decreto-lei, nomeadamente as que respeitem:
 
@@ -383,13 +428,13 @@ c) Às referidas na alínea g) do n.º 3 do artigo 4.º e na alínea a) do artig
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2024-898867718), em vigor a partir de 2025-01-02 00:00:00.*
 
-## Artigo 15.º — Informação e consulta dos trabalhadores
+#### Artigo 15.º — Informação e consulta dos trabalhadores
 
 O empregador deve assegurar a informação e consulta dos trabalhadores e dos seus representantes para a segurança e saúde no trabalho sobre a aplicação das disposições do presente decreto-lei.
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2024-898867718), em vigor a partir de 2025-01-02 00:00:00.*
 
-## Artigo 16.º — Registo e arquivo de documentos
+#### Artigo 16.º — Registo e arquivo de documentos
 
 O empregador deve organizar registos de dados e conservar arquivos atualizados, nomeadamente em suporte eletrónico, sobre:
 
@@ -403,52 +448,102 @@ d) Os registos de acidentes e incidentes de trabalho e das doenças profissionai
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 17.º — Conservação de registos e arquivos
+#### Artigo 17.º — Conservação de registos e arquivos
 
-1 - Os registos e arquivos referidos no artigo anterior devem ser conservados durante, pelo menos, 40 anos após ter terminado a exposição dos trabalhadores a que digam respeito.
+1 - Os registos e arquivos referidos no artigo anterior devem ser conservados durante a vida do trabalhador exposto e, após o seu falecimento, por um período mínimo de 20 anos, sendo garantido, em qualquer caso, um período de conservação não inferior a 40 anos após o termo da exposição.
 
 2 - Se a empresa cessar a atividade, os registos devem ser transferidos para o ISS, I. P., com exceção das fichas clínicas, que devem ser enviadas para o organismo competente da área governativa da saúde, sendo assegurada a sua confidencialidade.
 
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 17.º-A — Orientações práticas
+#### Artigo 17.º-A — Orientações práticas
 
 Os organismos competentes das áreas governativas do trabalho, solidariedade e segurança social e da saúde podem elaborar guias técnicos, ou outros referenciais, que contenham orientações práticas sobre a prevenção dos riscos profissionais, a proteção e vigilância da saúde dos trabalhadores expostos a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução, assim como sobre a avaliação de risco profissional.
 
 - *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102/2024 - Diário da República n.º 235/2024, Série I de 2024-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2024-898867718), em vigor a partir de 2020-08-03 00:00:00.*
 - *Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03*
 
-## Artigo 18.º — Contra-ordenações
+### Secção II — Exposição ao chumbo e seus compostos inorgânicos
 
-1 - Constitui contraordenação muito grave a violação dos artigos 4.º e 5.º, das alíneas a) a e), g) e j) a n) do artigo 6.º, do artigo 13.º e do n.º 3 do artigo 14.º
+- *Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 
-2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º, 9.º, 10.º, 11.º e 12.º, dos n.os 1, 2, 4 e 5 do artigo 14.º e dos artigos 15.º, 16.º e 17.º
+#### Artigo 17.º-B — Vigilância da saúde do trabalhador exposto ao chumbo e seus compostos inorgânicos
+
+1 - Na vigilância da saúde do trabalhador exposto ao chumbo e seus compostos inorgânicos, são observadas as especificidades do presente artigo.
+
+2 - A vigilância biológica referida na alínea e) do n.º 2 do artigo 12.º, e no artigo 12.º-A, inclui a medição do nível de chumbo no sangue, através da utilização da espetrometria de absorção ou de um método equivalente.
+
+3 - A vigilância referida no número anterior pode ser complementada com a prescrição pelo médico do trabalho de outros exames, designadamente, para determinação da protoporfirina de zinco no sangue, do ácido delta-aminolevulínico na urina e da desidratase do ácido delta-aminolevulínico no sangue.
+
+4 - O trabalhador exposto, ou potencialmente exposto, ao chumbo e seus compostos inorgânicos deve realizar exames de saúde periódicos anuais.
+
+5 - São realizados exames de saúde periódicos semestrais nas situações em que:
+
+a) Se verifique a exposição do trabalhador a uma concentração de chumbo na atmosfera do local de trabalho superior a 0,015 mg/m3; ou
+
+b) O resultado da medição do nível de chumbo no sangue do trabalhador seja superior a 9 μg Pb/100 ml de sangue ou, se trabalhadora em idade fértil, superior a 4,5 μg Pb/100 ml de sangue.
+
+6 - São realizados exames de saúde periódicos trimestrais quando se verifique a ultrapassagem do valor-limite de exposição profissional ou do valor-limite biológico.
+
+7 - Para além das situações estipuladas na alínea c) do n.º 3 do artigo 108.º do regime jurídico da promoção da segurança e saúde no trabalho, são realizados exames de saúde ocasionais quando:
+
+a) O trabalhador exposto os solicite;
+
+b) O médico do trabalho responsável pela vigilância da saúde os considere convenientes;
+
+c) Tenham decorrido três meses sobre a colocação do trabalhador em posto de trabalho exposto ao risco.
+
+- *Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+#### Artigo 17.º-C — Níveis de alerta de exposição ao chumbo e seus compostos inorgânicos
+
+1 - Sem prejuízo do disposto nos artigos 4.º-A e 12.º-B e no anexo ii, os valores previstos no n.º 5 do artigo 17.º-B devem ser considerados níveis de alerta para efeitos de revisão pelo empregador das medidas de prevenção e de proteção do trabalhador.
+
+2 - O valor de 4,5 μg Pb/100 ml de sangue deve, ainda, ser considerado um valor indicativo biológico de exposição a não exceder para trabalhadoras em idade fértil.
+
+3 - Sendo excedido o valor referido no número anterior, é aplicável o disposto no artigo 12.º-B, com as necessárias adaptações, salvo quanto à periodicidade dos exames de saúde prevista no n.º 5 do artigo 17.º-B.
+
+4 - As medidas referidas no n.º 1, destinadas a evitar ou a reduzir os riscos de exposição ao chumbo e seus compostos inorgânicos, têm em conta o risco potencial para o património genético e a proteção contra possíveis efeitos adversos na fertilidade e no desenvolvimento dos fetos.
+
+- *Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+## Capítulo III — Disposições finais
+
+- *Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
+
+### Artigo 18.º — Contra-ordenações
+
+1 - Constitui contraordenação muito grave a violação dos artigos 4.º a 5.º, das alíneas a) a e), g) e j) a n) do artigo 6.º, dos artigos 12.º-B e 13.º, do n.º 3 do artigo 14.º e do artigo 17.º-C.
+
+2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º a 12.º, dos n.ºs 1, 2, 4 e 5 do artigo 14.º, dos artigos 15.º a 17.º e do artigo 17.º-B.
 
 3 - O regime geral das contraordenações laborais previsto nos artigos 548.º a 566.º do Código do Trabalho aplica-se às infrações por violação do presente diploma.
 
 4 - O processamento das contraordenações laborais segue o regime processual aplicável às contraordenações laborais e de segurança social, aprovado pela Lei n.º 107/2009, de 14 de setembro, alterada pela Lei n.º 63/2013, de 27 de agosto.
 
+- *Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2026 - Diário da República n.º 205/2026, Série I de 2026-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799), em vigor a partir de 2026-11-02.*
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 19.º — Fiscalização
+### Artigo 19.º — Fiscalização
 
 A fiscalização do cumprimento do presente diploma compete à Autoridade para as Condições do Trabalho e à Direção-Geral da Saúde, no âmbito das respetivas competências.
 
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 20.º — Regiões Autónomas
+### Artigo 20.º — Regiões Autónomas
 
 Sem prejuízo das competências legislativas próprias, as competências atribuídas pelo presente diploma às autoridades e serviços administrativos são, nas Regiões Autónomas, exercidas pelos órgãos e serviços das respetivas administrações regionais.
 
 - *Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01*
 
-## Artigo 21.º — Revogação
+### Artigo 21.º — Revogação
 
 1 - É revogado o Decreto-Lei n.º 390/93, de 20 de Novembro.
 
 2 - É revogado o Decreto-Lei n.º 273/89, de 21 de Agosto, com efeitos a partir de 29 de Abril de 2003.
 
-## Artigo 22.º — Entrada em vigor
+### Artigo 22.º — Entrada em vigor
 
 1 - O presente diploma entra em vigor no 5.º dia útil após a sua publicação.
 

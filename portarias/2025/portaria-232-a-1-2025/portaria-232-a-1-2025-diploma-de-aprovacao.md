@@ -9,10 +9,10 @@ date: 2025-05-23
 issuer: "Agricultura e Pescas"
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-09-08
+last_amended: 2026-10-21
 source: "https://diariodarepublica.pt/dr/detalhe/portaria/2025-919311876"
 original_pdf: "https://files.diariodarepublica.pt/1s/2025/05/09901/0000200018.pdf"
-retrieved: 2026-10-25
+retrieved: 2026-11-01
 summary: "Estabelece o regime específico dos apoios a conceder ao abrigo do artigo 78.º do Regulamento (UE) 2021/2115 , no que se refere à intervenção C.5.5 «Acompanhamento técnico especializado ― Intercâmbio de conhecimento», do domínio C.5 «Conhecimento», do eixo C «Desenvolvimento Rural» do PEPAC no continente."
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "portaria-232-a-1-2025"
@@ -111,7 +111,7 @@ b) Possuírem registo e declaração do beneficiário efetivo devidamente atuali
 
 c) Demonstrarem a existência de recursos adequados, nomeadamente, em termos de pessoal qualificado, experiência, fiabilidade e imparcialidade.
 
-3 - Os candidatos aos apoios previstos na presente secção, não podem ser empresas em dificuldade, na aceção da alínea a) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
+3 - Os candidatos aos apoios previstos na presente secção, não podem ser empresas em dificuldade, na aceção da alínea b) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
 
 4 - As condições previstas nas alíneas a), c) e d) do n.º 1, bem como as previstas nas alíneas a) e c) do n.º 2 e no n.º 3 devem encontrar-se cumpridas à data da submissão da candidatura.
 
@@ -119,6 +119,7 @@ c) Demonstrarem a existência de recursos adequados, nomeadamente, em termos de 
 
 6 - No caso de candidaturas em parceria, todos os parceiros devem reunir as condições estabelecidas nos n.os 1 a 3.
 
+- *Alterado pelo/a Artigo 2.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
 - *Alterado pelo/a Artigo 16.º do/a [Portaria n.º 320-C/2026/1 - Diário da República n.º 147/2026, Suplemento, Série I de 2026-07-31](https://diariodarepublica.pt/dr/detalhe/portaria/320-c-2026-1153698652), em vigor a partir de 2026-08-01, com efeitos a partir de 2025-05-23.*
 
 #### Artigo 7.º — Critérios de elegibilidade das operações
@@ -361,6 +362,106 @@ b) Taxa fixa.
 
 6 - O nível do apoio previsto na presente secção é de 100 %, até ao montante máximo de 25 000 euros por agricultor, enquanto beneficiário final.
 
+### Secção IV — PROMOÇÃO DE PRÁTICAS DE AGRICULTURA DE PRECISÃO
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
+#### Artigo 19.º-A — Beneficiários
+
+Podem beneficiar dos apoios previstos na presente secção:
+
+a) Organizações de produtores reconhecidas ao abrigo da Portaria n.º 298/2019, de 9 de setembro, na sua redação atual.
+
+b) Associações e cooperativas, com atividade no setor do vinho e olival.
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
+#### Artigo 19.º-B — Critérios de elegibilidade dos beneficiários
+
+1 - Nos termos do disposto no artigo 7.º do Decreto-Lei n.º 12/2023, de 24 de fevereiro, os candidatos aos apoios previstos na presente secção devem reunir as seguintes condições:
+
+a) Encontrarem-se legalmente constituídos;
+
+b) Terem a situação tributária e contributiva regularizada perante, respetivamente, a administração fiscal e a segurança social;
+
+c) Terem a situação regularizada em matéria de reposições, no âmbito do financiamento do FEADER e do FEAGA ou terem constituído garantia a favor do IFAP, I. P.;
+
+d) Não terem apresentado a mesma candidatura, no âmbito da qual ainda esteja a decorrer o processo de decisão ou em que a decisão sobre o pedido de financiamento tenha sido favorável exceto nas situações em que tenha sido apresentada desistência.
+
+2 - Sem prejuízo dos critérios de elegibilidade referidos no número anterior, os candidatos aos apoios previstos na presente secção devem ainda cumprir o seguinte:
+
+a) Não terem sido condenados em processo-crime por factos que envolvam disponibilidades financeiras no âmbito dos Fundos Europeus;
+
+b) Possuírem registo e declaração do beneficiário efetivo devidamente atualizada, sempre que se trate de beneficiários sujeitos ao RCBE.
+
+3 - Os candidatos aos apoios previstos na presente secção não podem ser empresas em dificuldade, na aceção da alínea b) do artigo 3.º da presente portaria, nem sobre estes impender um processo de recuperação de auxílios de Estado, declarados incompatíveis com o mercado interno, pela Comissão Europeia.
+
+4 - As condições previstas nas alíneas a), c) e d) do n.º 1, bem como a prevista na alínea a) do n.º 2 e no n.º 3, devem encontrar-se cumpridas à data da submissão da candidatura.
+
+5 - A condição prevista na alínea b) do n.º 1 pode ser aferida até ao momento da apresentação do primeiro pedido de pagamento e a condição prevista na alínea b) do n.º 2 pode ser aferida até à data de decisão da candidatura.
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
+#### Artigo 19.º-C — Critérios de elegibilidade das operações
+
+1 - Podem beneficiar dos apoios previstos na presente secção as operações que se enquadrem nos objetivos estabelecidos no artigo 2.º e apresentem um plano de ação que:
+
+a) Promova a sensibilização da população-alvo e a prestação de serviços de agricultura de precisão, nos termos a definir em orientação técnica;
+
+b) Promova a melhoria do conhecimento da população-alvo relativamente às parcelas e a eliminação localizada de fatores limitantes nas culturas anuais e perenes, em fase pré e pós-plantação;
+
+c) Tenha duração até três anos;
+
+d) Inclua os seguintes elementos:
+
+i) Descrição sumária da situação existente antes do início da operação;
+
+ii) Identificação da área geográfica de atuação;
+
+iii) Objetivos, resultados e metas esperados;
+
+iv) Identificação das atividades, calendarização, potenciais beneficiários, responsabilidades e recursos alocados;
+
+e) Tenha início após a data constante no aviso para apresentação das candidaturas, nos termos referidos no n.º 2.
+
+2 - A elegibilidade temporal do plano de ação é definida no aviso para a apresentação de candidaturas.
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
+#### Artigo 19.º-D — Critérios de seleção das candidaturas
+
+1 - Para efeitos de seleção de candidaturas aos apoios na presente secção, são considerados, designadamente, os seguintes critérios:
+
+a) Abrangência territorial;
+
+b) Diversidade nas ações previstas;
+
+c) Experiência na atividade na prestação de serviços de acompanhamento técnico.
+
+2 - A hierarquização dos critérios constantes no número anterior, bem como os respetivos fatores, fórmulas, ponderação e critérios de desempate são definidos pela autoridade de gestão do PEPAC no continente e constam do aviso de abertura do período de apresentação de candidaturas.
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
+#### Artigo 19.º-E — Forma, nível e limite do apoio
+
+1 - O apoio previsto na presente secção é concedido sob a forma de subvenção não reembolsável.
+
+2 - O apoio a conceder no âmbito da presente secção assume as seguintes formas:
+
+a) Reembolso dos custos elegíveis efetivamente incorridos pelo beneficiário;
+
+b) Taxa fixa.
+
+3 - A forma de reembolso dos custos elegíveis efetivamente incorridos prevista na alínea a) do n.º 2 do presente artigo é aplicável aos custos diretos com pessoal, designadamente, remunerações e outras prestações de natureza salarial, encargos sociais e outras despesas associadas em condições a definir em orientação técnica.
+
+4 - A forma de taxa fixa prevista na alínea b) do n.º 2 do presente artigo é de 40 % dos custos diretos com pessoal, de acordo com o disposto no número anterior e conforme a alínea c) do n.º 2 do artigo 83.º do Regulamento (UE) 2021/2115.
+
+5 - O limite máximo de apoio a conceder por plano de ação é de 150 000 euros.
+
+6 - O nível do apoio previsto na presente secção é de 100 %, até ao montante máximo de 25 000 euros por agricultor, enquanto beneficiário final.
+
+- *Aditado pelo/a Artigo 3.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
+
 ## Capítulo III — PROCEDIMENTO
 
 ### Artigo 20.º — Apresentação das candidaturas
@@ -453,7 +554,7 @@ a) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 
 b) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em relação às atividades realizadas no ano anterior, de acordo com modelo divulgado pela autoridade de gestão do PEPAC no continente.
 
-4 - Além do disposto nos n.os 1 e 2, os beneficiários dos apoios constantes na secção ii da presente portaria são, ainda, obrigados a:
+4 - Para além do disposto nos n.ºs 1 e 2, os beneficiários dos apoios constantes na secção ii e na secção iv da presente portaria são, ainda, obrigados a:
 
 a) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário exceto em situações devidamente justificadas em sede de pedido de pagamento;
 
@@ -479,6 +580,7 @@ d) Apresentar relatórios anuais de progresso, até 31 de março de cada ano, em
 
 10 - Sem prejuízo do disposto no n.º 8 do artigo 27.º da presente portaria, o incumprimento do n.º 7 do mesmo artigo constitui fundamento suscetível de determinar a revogação da decisão de aprovação.
 
+- *Alterado pelo/a Artigo 2.º do/a [Portaria n.º 463/2026/1 - Diário da República n.º 204/2026, Série I de 2026-10-21](https://diariodarepublica.pt/dr/detalhe/portaria/463-2026-1184061223), em vigor a partir de 2026-10-22.*
 - *Alterado pelo/a Artigo 10.º do/a [Portaria n.º 426/2026/1 - Diário da República n.º 174/2026, Série I de 2026-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/426-2026-1167945131), em vigor a partir de 2026-09-09, com efeitos a partir de 2025-05-24.*
 
 ### Artigo 25.º — Execução das operações

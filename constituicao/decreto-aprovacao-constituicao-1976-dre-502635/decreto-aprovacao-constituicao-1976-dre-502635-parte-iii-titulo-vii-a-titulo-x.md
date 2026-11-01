@@ -11,7 +11,7 @@ text_version: "consolidado"
 last_amended: 2005-08-12
 source: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775"
 original_pdf: "https://files.diariodarepublica.pt/1s/1976/04/08600/07380775.pdf"
-retrieved: 2026-10-21
+retrieved: 2026-11-01
 summary: "Aprova a Constituição da República Portuguesa"
 legal_notice: "Texto consolidado sem valor legal. Confirma no Diário da República antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "decreto-aprovacao-constituicao-1976-dre-502635"
@@ -464,9 +464,9 @@ Junto de cada região pode haver um representante do Governo, nomeado em Conselh
 
 1. A fim de intensificar a participação das populações na vida administrativa local podem ser constituídas organizações de moradores residentes em área inferior à da respectiva freguesia.
 
-2. A assembleia de freguesia, por sua iniciativa, ou a requerimento de comissões de moradores ou de um número significativo de moradores, demarcará as áreas territoriais das organizações referidas no número anterior, solucionando os eventuais conflitos daí resultantes.
+2. A assembleia de freguesia, por sua iniciativa ou a requerimento de comissões de moradores ou de um número significativo de moradores, demarcará as áreas territoriais das organizações referidas no número anterior, solucionando os eventuais conflitos daí resultantes.
 
-- *Alterado pelo/a Artigo 169.º do/a [Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, Suplemento n.º 1, Série I de 1989-07-08](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551), em vigor a partir de 1989-08-07*
+- *Alterado pelo/a Artigo 169.º do/a Lei Constitucional n.º 1/89 - Diário da República n.º 155/1989, 1º Suplemento, Série I de 1989-07-08, em vigor a partir de 1989-08-07.*
 - *Alterado pelo/a Artigo 196.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30*
 
 ##### Artigo 264.º (Estrutura)
@@ -546,7 +546,7 @@ b) De participação, sem voto, através de representantes seus, na assembleia d
 
 #### Artigo 269.º (Regime da função pública)
 
-1. No exercício das suas funções, trabalhadores da Administração Pública e demais agentes do Estado e outras entidades públicas estão exclusivamente ao serviço do interesse público, tal como é definido, nos termos da lei, pelos órgãos competentes da Administração.
+1. No exercício das suas funções, os trabalhadores da Administração Pública e demais agentes do Estado e outras entidades públicas estão exclusivamente ao serviço do interesse público, tal como é definido, nos termos da lei, pelos órgãos competentes da Administração.
 
 2. Os trabalhadores da Administração Pública e demais agentes do Estado e outras entidades públicas não podem ser prejudicados ou beneficiados em virtude do exercício de quaisquer direitos políticos previstos na Constituição, nomeadamente por opção partidária.
 
@@ -556,7 +556,7 @@ b) De participação, sem voto, através de representantes seus, na assembleia d
 
 5. A lei determina as incompatibilidades entre o exercício de empregos ou cargos públicos e o de outras actividades.
 
-- *Alterado pelo/a Artigo 201.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30, produz efeitos a partir de 1982-10-30*
+- *Alterado pelo/a Artigo 201.º do/a [Lei Constitucional n.º 1/82 - Diário da República n.º 227/1982, Série I de 1982-09-30](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1982-375254), em vigor a partir de 1982-10-30.*
 
 #### Artigo 270.º (Restrições ao exercício de direitos)
 
